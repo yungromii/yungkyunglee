@@ -52,7 +52,7 @@ header {
     overflow-wrap: break-word; /* 긴 단어 줄바꿈 */
     z-index: 10;
     line-height: 1.6; /* 줄 간격 조정 */
-    font-size: 12px;
+    font-size: 0px; /* 원래 12 */
 }
 /* 이름 탭을 호버하면 박스 표시 */
 .contact-info:hover .hover-box {
