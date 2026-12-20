@@ -1,0 +1,162 @@
+/* Match the project text and media to the site header's left edge. */
+.project-page {
+    --project-gutter: 20px;
+    --media-gap: 12px;
+}
+
+.project-page > .portfolio-header {
+    background: #f5f5f5;
+    padding-inline: var(--project-gutter);
+}
+
+.project-page .project-layout,
+.project-page #project-container.project-layout {
+    display: block;
+    width: auto;
+    max-width: none;
+    min-height: auto;
+    margin: 0;
+    padding: 64px var(--project-gutter) 58px;
+}
+
+.project-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: clamp(16px, 2.5vw, 36px);
+    align-items: start;
+    margin-bottom: clamp(16px, 2vw, 28px);
+}
+
+.project-layout .project-intro h1,
+.project-layout .project-intro p,
+.project-layout .project-intro a {
+    font: inherit;
+    text-align: left;
+    margin: 0;
+}
+
+.project-intro {
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.project-heading h1 + p {
+    margin-top: 3px !important;
+}
+
+.project-copy > * + * {
+    margin-top: 8px !important;
+}
+
+/* Keep panels inside the project container for the existing tab controls. */
+.project-page #project-container > .media-section {
+    width: 100%;
+    max-width: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    justify-items: stretch;
+    gap: var(--media-gap);
+    margin-bottom: var(--media-gap);
+}
+
+.project-page #project-container > .media-section.tab-content:not(.active) {
+    display: none;
+}
+
+.project-layout .media-section > :only-child,
+.project-layout .media-section > .wideposter,
+.project-layout .media-section > .video-container {
+    grid-column: 1 / -1;
+}
+
+.project-layout .media-section > .imagee-item {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+.project-layout .media-section img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    zoom: 1;
+}
+
+.project-layout .media-section .ti-group {
+    grid-column: 1 / -1;
+    zoom: 1;
+}
+
+.project-layout .video-container {
+    width: 100%;
+}
+
+.project-page .project-layout #background-video,
+.project-page .project-layout .video-container video {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.project-layout.portfolio-series > a,
+.project-layout.portfolio-series > .video-container {
+    display: block;
+    margin-bottom: var(--media-gap);
+}
+
+.project-layout.portfolio-series img {
+    max-height: none;
+}
+
+.project-layout .cine-sheets {
+    margin-top: 0;
+    gap: var(--media-gap);
+}
+
+.project-layout.meme section + section {
+    margin-top: 26px;
+}
+
+.project-layout.meme .intro {
+    margin-bottom: 8px;
+}
+
+.project-layout.meme .intro h2 {
+    font-size: 14px;
+}
+
+.project-layout.p2 .p2-gallery > .p2-screens:first-child {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-layout.p2 .p2-gallery > .p2-screens:first-child img:first-child {
+    grid-column: 1 / -1;
+}
+
+.project-layout.p2 .p2-details img {
+    width: 100%;
+    max-height: none;
+}
+
+@media (max-width: 680px) {
+    .project-intro {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .project-layout.p2 .p2-gallery > .p2-screens:first-child,
+    .project-page #project-container > .media-section {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 360px) {
+    .project-page {
+        --project-gutter: 12px;
+    }
+}

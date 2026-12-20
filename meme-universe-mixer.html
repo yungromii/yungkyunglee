@@ -11,8 +11,9 @@
     <link rel="stylesheet" href="assets/meme/archive.css">
     <link rel="stylesheet" href="assets/portfolio-nav.css">
     <script src="assets/portfolio-language.js"></script>
+    <link rel="stylesheet" href="assets/project-layout.css">
 </head>
-<body>
+<body class="project-page">
     <header class="portfolio-header">
         <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
         <nav aria-label="Main navigation">
@@ -26,14 +27,23 @@
         </nav>
     </header>
 
-    <main class="meme">
-        <h1>Meme Universe-Mixer</h1>
+    <main class="project-layout meme">
+        <div class="project-intro">
+            <div class="project-heading">
+                <h1>Meme Universe-Mixer</h1>
+                <p><span class="portfolio-en" lang="en">Web</span><span class="portfolio-ko" lang="ko">웹</span></p>
+            </div>
+            <div class="project-copy">
+                <p><span class="portfolio-en" lang="en">Explore a collection of memes and trace the variants that grew out of each one.</span><span class="portfolio-ko" lang="ko">밈을 한눈에 펼쳐 보고, 같은 밈에서 파생된 이미지들을 따라간다.</span></p>
+                <p><span class="portfolio-en" lang="en">Put Wojak’s expression on Pepe, then choose props, a caption, and a background to make a new meme.</span><span class="portfolio-ko" lang="ko">페페의 얼굴에 워작의 표정을 얹고, 소품과 문구, 배경을 골라 새로운 밈을 만든다.</span></p>
+            </div>
+        </div>
         <section aria-labelledby="universe">
             <div class="intro">
                 <h2 id="universe"><small>01</small>Meme Universe</h2>
                 <a href="https://yungromii.github.io/meme-universe/" target="_blank" rel="noopener"><span class="portfolio-en" lang="en">Explore site ↗</span><span class="portfolio-ko" lang="ko">사이트 탐색 ↗</span></a>
             </div>
-            <p><span class="portfolio-en" lang="en">Explore a collection of memes and trace the variants that grew out of each one.</span><span class="portfolio-ko" lang="ko">밈을 한눈에 펼쳐 보고, 같은 밈에서 파생된 이미지들을 따라간다.</span></p>
+            
             <div class="frame" inert>
                 <iframe src="assets/meme/universe.html" title="Meme Universe 화면 기록" tabindex="-1" sandbox="allow-scripts"></iframe>
             </div>
@@ -49,7 +59,7 @@
                 <h2 id="mixer"><small>02</small>Meme Mixer</h2>
                 <a href="https://yungromii.github.io/meme-remix-game/" target="_blank" rel="noopener"><span class="portfolio-en" lang="en">Try the mixer ↗</span><span class="portfolio-ko" lang="ko">직접 만들기 ↗</span></a>
             </div>
-            <p><span class="portfolio-en" lang="en">Put Wojak’s expression on Pepe, then choose props, a caption, and a background to make a new meme.</span><span class="portfolio-ko" lang="ko">페페의 얼굴에 워작의 표정을 얹고, 소품과 문구, 배경을 골라 새로운 밈을 만든다.</span></p>
+            
             <div class="frame" inert>
                 <iframe src="assets/meme/mixer.html" title="Meme Mixer 화면 기록" tabindex="-1" sandbox="allow-scripts" loading="lazy"></iframe>
             </div>
