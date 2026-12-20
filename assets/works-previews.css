@@ -1,4 +1,4 @@
-#works .work-item:has(img[data-animation]) {
+#works .work-item {
     position: relative;
     transition: transform 180ms ease;
 }

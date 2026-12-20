@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" type="text/css" href="assets/style.css">
+    <link rel="stylesheet" type="text/css" href="assets/style.css?v=header-flow">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yungkyung Lee</title>
 
@@ -10,7 +10,8 @@
     <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
     <link rel="stylesheet" href="assets/portfolio-nav.css">
     <script src="assets/portfolio-language.js"></script>
-    <link rel="stylesheet" href="assets/works-previews.css?v=2">
+    <link rel="stylesheet" href="assets/landing-gallery.css?v=open-gallery">
+    <link rel="stylesheet" href="assets/works-previews.css?v=open-gallery">
     <script src="assets/works-previews.js" defer></script>
 </head>
 <body>
@@ -27,140 +28,110 @@
         </nav>
     </header>
 
-    <div id="category-filters">
-        <button data-filter="3d">3D</button>
-        <button data-filter="print"><span class="portfolio-en" lang="en">PRINT</span><span class="portfolio-ko" lang="ko">인쇄</span></button>
-        <button data-filter="goods"><span class="portfolio-en" lang="en">GOODS</span><span class="portfolio-ko" lang="ko">굿즈</span></button>
-        <button data-filter="identity"><span class="portfolio-en" lang="en">IDENTITY</span><span class="portfolio-ko" lang="ko">아이덴티티</span></button>
-        <button data-filter="animation"><span class="portfolio-en" lang="en">ANIMATION</span><span class="portfolio-ko" lang="ko">애니메이션</span></button>
-        <button data-filter="web"><span class="portfolio-en" lang="en">WEB</span><span class="portfolio-ko" lang="ko">웹</span></button>
-        <button data-filter="romi"><span class="portfolio-en" lang="en">CHARACTER</span><span class="portfolio-ko" lang="ko">캐릭터</span></button>
-       
-    </div>
-    
+    <main class="landing-gallery works-gallery" aria-label="Works">
+        <div id="category-filters">
+            <button data-filter="3d">3D</button>
+            <button data-filter="print"><span class="portfolio-en" lang="en">PRINT</span><span class="portfolio-ko" lang="ko">인쇄</span></button>
+            <button data-filter="goods"><span class="portfolio-en" lang="en">GOODS</span><span class="portfolio-ko" lang="ko">굿즈</span></button>
+            <button data-filter="identity"><span class="portfolio-en" lang="en">IDENTITY</span><span class="portfolio-ko" lang="ko">아이덴티티</span></button>
+            <button data-filter="animation"><span class="portfolio-en" lang="en">ANIMATION</span><span class="portfolio-ko" lang="ko">애니메이션</span></button>
+            <button data-filter="web"><span class="portfolio-en" lang="en">WEB</span><span class="portfolio-ko" lang="ko">웹</span></button>
+            <button data-filter="romi"><span class="portfolio-en" lang="en">CHARACTER</span><span class="portfolio-ko" lang="ko">캐릭터</span></button>
+           
+        </div>
+        <div id="works" class="gallery-row">
+            <a href="romi-night.html" class="work-item gallery-work" style="--span: 5" data-categories="romi print goods">
+                <img src="assets/img/romi-night/2.jpg" alt="">
+                <span class="gallery-caption">Romi Night</span>
+            </a>
 
-    
+            <a href="type-romi.html" class="work-item gallery-work" style="--span: 7" data-categories="romi web print">
+                <img src="assets/img/type-romi/2.jpg" alt="">
+                <span class="gallery-caption">Type ROMI</span>
+            </a>
 
-    <section id="works">
-        <a href="romi-night.html" class="work-item" data-categories="romi print goods">
-            <img src="assets/img/romi-night/2.jpg" alt="">
-            <p class="no-margin">Romi Night</p>
-        </a>
+            <a href="meme-mixer.html" class="work-item gallery-work" style="--span: 6" data-categories="web">
+                <img src="assets/works-stills/meme-mixer.webp" data-animation="assets/gif/meme-mixer.gif" alt="" width="560" height="396" loading="lazy" decoding="async">
+                <span class="gallery-caption"><span class="portfolio-en" lang="en">Meme Mixer</span><span class="portfolio-ko" lang="ko">밈 믹서</span></span>
+            </a>
 
-        <a href="type-romi.html" class="work-item" data-categories="romi web print">
-            <img src="assets/img/type-romi/2.jpg" alt="">
-            <p class="no-margin">Type ROMI</p>
-        </a>
+            <a href="meme-universe.html" class="work-item gallery-work" style="--span: 6" data-categories="web">
+                <img src="assets/works-stills/meme-universe.webp" data-animation="assets/gif/meme-universe.gif" alt="" width="560" height="396" loading="lazy" decoding="async">
+                <span class="gallery-caption"><span class="portfolio-en" lang="en">Meme Universe</span><span class="portfolio-ko" lang="ko">밈 유니버스</span></span>
+            </a>
 
-        <a href="meme-mixer.html" class="work-item" data-categories="web">
-            <img src="assets/works-stills/meme-mixer.webp" data-animation="assets/gif/meme-mixer.gif" alt="" width="560" height="396" loading="lazy" decoding="async">
-            <p class="no-margin"><span class="portfolio-en" lang="en">Meme Mixer</span><span class="portfolio-ko" lang="ko">밈 믹서</span></p>
-        </a>
+            <a href="gaze.html" class="work-item gallery-work" style="--span: 7" data-categories="web">
+                <img src="assets/works-stills/Gaze.webp" data-animation="assets/gif/Gaze.gif" alt="">
+                <span class="gallery-caption">Gaze</span>
+            </a>
 
-        <a href="meme-universe.html" class="work-item" data-categories="web">
-            <img src="assets/works-stills/meme-universe.webp" data-animation="assets/gif/meme-universe.gif" alt="" width="560" height="396" loading="lazy" decoding="async">
-            <p class="no-margin"><span class="portfolio-en" lang="en">Meme Universe</span><span class="portfolio-ko" lang="ko">밈 유니버스</span></p>
-        </a>
+            <a href="p2.html" class="work-item gallery-work" style="--span: 5" data-categories="">
+                <img src="assets/p2/editor.webp" alt="" loading="lazy">
+                <span class="gallery-caption">P2</span>
+            </a>
 
-        <a href="gaze.html" class="work-item" data-categories="web">
-            <img src="assets/works-stills/Gaze.webp" data-animation="assets/gif/Gaze.gif" alt="">
-            <p class="no-margin">Gaze</p>
-        </a>
+            <a href="photobook.html" class="work-item gallery-work" style="--span: 7" data-categories="print">
+                <img src="assets/photobook/dsc07116.webp" width="1600" height="1066" alt="" loading="lazy" decoding="async">
+                <span class="gallery-caption">photobook</span>
+            </a>
 
-        <a href="p2.html" class="work-item" data-categories="">
-            <img src="assets/p2/editor.webp" alt="" loading="lazy">
-            <p class="no-margin">P2</p>
-        </a>
+            <a href="moje-now.html" class="work-item gallery-work" style="--span: 5" data-categories="">
+                <img src="assets/moje-now/poster.webp" alt="" loading="lazy">
+                <span class="gallery-caption"><span class="portfolio-en" lang="en">Moje Now</span><span class="portfolio-ko" lang="ko">모제 노우</span></span>
+            </a>
 
-        <a href="photobook.html" class="work-item" data-categories="print">
-            <span class="work-title-cover">photobook</span>
-        </a>
+            <a href="cine-theatre.html" class="work-item gallery-work" style="--span: 5" data-categories="print identity">
+                <img src="assets/cine-theatre/thumb-srgb.webp" alt="">
+                <span class="gallery-caption"><span class="portfolio-en" lang="en">Ciné-théâtre</span><span class="portfolio-ko" lang="ko">씨네 테아트르</span></span>
+            </a>
 
-        <a href="moje-now.html" class="work-item" data-categories="">
-            <img src="assets/moje-now/poster.webp" alt="" style="object-fit:contain" loading="lazy">
-            <p class="no-margin"><span class="portfolio-en" lang="en">Moje Now</span><span class="portfolio-ko" lang="ko">모제 노우</span></p>
-        </a>
+            <a href="romis-outfit.html" class="work-item gallery-work" style="--span: 7" data-categories="romi web goods">
+                <img src="assets/works-stills/romis-outfit.webp" data-animation="assets/gif/romis-outfit.gif" alt="Romi's Outfit">
+                <span class="gallery-caption">ROMI's OUTFIT</span>
+            </a>
 
-        <a href="cine-theatre.html" class="work-item" data-categories="print identity">
-            <img src="assets/cine-theatre/thumb-srgb.webp" alt="" style="object-fit:contain">
-            <p class="no-margin"><span class="portfolio-en" lang="en">Ciné-théâtre</span><span class="portfolio-ko" lang="ko">씨네 테아트르</span></p>
-        </a>
+            <a href="romi-world.html" class="work-item gallery-work" style="--span: 5" data-categories="3d romi print goods">
+                <img src="assets/img/outfit/Rp.jpg" alt="Romi World">
+                <span class="gallery-caption">ROMI WORLD</span>
+            </a>
 
-        <a href="romis-outfit.html" class="work-item" data-categories="romi web goods">
-            <img src="assets/works-stills/romis-outfit.webp" data-animation="assets/gif/romis-outfit.gif" alt="Romi's Outfit">
-            <p class="no-margin">ROMI's OUTFIT</p>
-        </a>
+            <a href="sewingworks.html" class="work-item gallery-work" style="--span: 7" data-categories="romi goods">
+                <img src="assets/img/thb/emb.jpg" alt="Sewing Works">
+                <span class="gallery-caption">Sewing Works</span>
+            </a>
 
-        <a href="romi-world.html" class="work-item" data-categories="3d romi print goods">
-            <img src="assets/img/outfit/Rp.jpg" alt="Romi World">
-            <p class="no-margin">ROMI WORLD</p>
-        </a>
+            <a href="nodeulsum.html" class="work-item gallery-work" style="--span: 6" data-categories="identity print goods">
+                <img src="assets/img/thb/nds.jpg" alt="nodeulsum">
+                <span class="gallery-caption">Nodeul Island</span>
+            </a>
 
-        <a href="sewingworks.html" class="work-item" data-categories="romi goods">
-            <img src="assets/img/thb/emb.jpg" alt="Sewing Works">
-            <p class="no-margin">Sewing Works</p>
-        </a>
+            <a href="terayama.html" class="work-item gallery-work" style="--span: 6" data-categories="print">
+                <img src="assets/img/thb/terayama.jpg" alt="terayama">
+                <span class="gallery-caption"><span class="portfolio-en" lang="en">Terayama Shūji Exhibition</span><span class="portfolio-ko" lang="ko">Terayama Shuji 展</span></span>
+            </a>
 
-        <a href="nodeulsum.html" class="work-item" data-categories="identity print goods">
-            <img src="assets/img/thb/nds.jpg" alt="nodeulsum">
-            <p class="no-margin">Nodeul Island</p>
-        </a>
+            <a href="street-angels.html" class="work-item gallery-work" style="--span: 7" data-categories="romi animation goods">
+                <img src="assets/works-stills/street-angels.webp" data-animation="assets/gif/street-angels.gif" alt="Street Angels">
+                <span class="gallery-caption">STREET ANGELS</span>
+            </a>
 
-        <a href="terayama.html" class="work-item" data-categories="print">
-            <img src="assets/img/thb/terayama.jpg" alt="terayama">
-            <p class="no-margin"><span class="portfolio-en" lang="en">Terayama Shūji Exhibition</span><span class="portfolio-ko" lang="ko">Terayama Shuji 展</span></p>
-        </a>
+            <a href="stalker-romi.html" class="work-item gallery-work" style="--span: 5" data-categories="3d animation romi">
+                <img src="assets/works-stills/Cc.webp" data-animation="assets/gif/Cc.gif" alt="Stalker">
+                <span class="gallery-caption">STALKER</span>
+            </a>
 
-         <a href="street-angels.html" class="work-item" data-categories="romi animation goods">
-            <img src="assets/works-stills/street-angels.webp" data-animation="assets/gif/street-angels.gif" alt="Street Angels">
-            <p class="no-margin">STREET ANGELS</p>
-        </a>
+            <a href="erotic-garden.html" class="work-item gallery-work" style="--span: 5" data-categories="romi animation">
+                <img src="assets/works-stills/Ero.webp" data-animation="assets/gif/Ero.gif" alt="Erotic Garden">
+                <span class="gallery-caption">EROTIC GARDEN</span>
+            </a>
 
-        <a href="stalker-romi.html" class="work-item" data-categories="3d animation romi">
-            <img src="assets/works-stills/Cc.webp" data-animation="assets/gif/Cc.gif" alt="Stalker">
-            <p class="no-margin">STALKER</p>
-        </a>
+            <a href="10-1.html" class="work-item gallery-work" style="--span: 7" data-categories="web">
+                <img src="assets/works-stills/10.1.webp" data-animation="assets/gif/10.1.gif" alt="10.1">
+                <span class="gallery-caption"><span class="portfolio-en" lang="en">October 1: Armed Forces Day</span><span class="portfolio-ko" lang="ko">10월 1일 : 국군의 날</span></span>
+            </a>
+        </div>
+    </main>
 
-        <a href="erotic-garden.html" class="work-item" data-categories="romi animation">
-            <img src="assets/works-stills/Ero.webp" data-animation="assets/gif/Ero.gif" alt="Erotic Garden">
-            <p class="no-margin">EROTIC GARDEN</p>
-        </a>
-
-        <a href="10-1.html" class="work-item" data-categories="web">
-            <img src="assets/works-stills/10.1.webp" data-animation="assets/gif/10.1.gif" alt="10.1">
-            <p class="no-margin"><span class="portfolio-en" lang="en">October 1: Armed Forces Day</span><span class="portfolio-ko" lang="ko">10월 1일 : 국군의 날</span></p>
-        </a>
-
-
-
-        <!--
-
-        <a href="movie-redesign.html" class="work-item" data-categories="print poster book">
-            <img src="assets/img/thb/t.7.png" alt="Movie Redesign">
-            <p class="no-margin">CINEMA REDESIGNED</p>
-        </a>
-
-        -->
-
-       
-
-
-       <!-- <a href="toon-render.html" class="work-item" data-categories="3d romi video">
-            <img src="assets/vid/Swim.gif" alt="Toon Render">
-            <p class="no-margin">TOON RENDERED ROMI SERIES</p>
-        </a>
-
-        
-
-
-        <a href="buddha.html" class="work-item" data-categories="3d video">
-            <img src="assets/vid/Bud1.gif" alt="Buddha">
-            <p class="no-margin">BUDDHA SERIES</p>
-
-            -->
-        </a>
-    </section>
-
-    <script type="text/javascript" src="assets/init.js"></script>
+    <script type="text/javascript" src="assets/init.js?v=open-gallery"></script>
 </body>
 </html>

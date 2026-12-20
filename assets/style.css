@@ -32,10 +32,9 @@ body {
 
 /* 헤더 스타일 */
 header {
-    background: var(--portfolio-background);
+    background: transparent;
     padding: 10px 20px;
-    position: fixed;
-    top: 0;
+    position: relative;
     width: 100%;
     display: flex; /* 수평 정렬 */
     justify-content: space-between; /* 이름은 왼쪽, 메뉴는 오른쪽 */
@@ -153,36 +152,6 @@ text-decoration: none;
    
 }
 
-/* 카테고리 필터 버튼 스타일 */
-#category-filters {
-    display: flex;
-    gap: 10px;
-    justify-content: center;
-   flex-wrap: wrap;
-margin: 60px 0 20px; /* 헤더와 적절한 간격 유지 */
-    padding: 20px 30px 0;
-}
-#category-filters button {
-    padding: 7px 11px;
-    border: 1px solid var(--portfolio-border);
-    border-radius: 12px;
-    background: var(--portfolio-surface);
-    font-family: J;
-    font-size: 14px;
-    transition: background-color 0.3s;
-    text-decoration: none;
-    color: var(--portfolio-text);
-}
-#category-filters button:hover {
-   
-    background: var(--portfolio-selected) !important;
-    cursor: pointer !important;
-}
-#category-filters button.active {
-    background-color: var(--portfolio-selected);
-    color: var(--portfolio-text);
-}
-
 @keyframes gradientMove {
     0% {
         background-position: 0% 50%;
@@ -282,15 +251,6 @@ h1{margin-bottom: 0.2em; font-size:21px;}
   margin: 20px 0;  /* 위아래 간격 */
 }
 
-/* works 섹션 스타일 */
-#works {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-    gap: 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
 #video-background {
   position: fixed;
   top: 0;
@@ -299,36 +259,6 @@ h1{margin-bottom: 0.2em; font-size:21px;}
   height: 100%;
   object-fit: cover; /* 비디오 크기를 화면에 맞추기 */
   z-index: -1; /* 백그라운드 뒤에 오도록 설정 */
-}
-
-/* Works 페이지 설정 */
-#works {
-    display: grid;
-    gap: 20px;
-    overflow: auto;
-    margin: 0 auto;
-    max-width: 1200px; /* 최대 너비 제한 */   
-}
-
-.work-item {
-    margin: 0 10px;
-    padding: 20px;
-    border: 1px solid var(--portfolio-border);
-    text-align: center;
-    background: var(--portfolio-surface);
-    border-radius: 10px;
-    font-size: 12px; 
-}
-
-#works .work-item img,
-#works .work-item video {
-       margin-bottom: 16px;
-     width: 100%;
-    height: auto;
-    aspect-ratio: 877 / 620; /* 가로:세로 비율 설정 */
-    overflow: hidden; /* 초과 부분 숨김 */
-    object-fit: cover; /* 비율을 유지하지 않고 컨테이너를 채움 */
-    object-position: center; /* 중앙을 기준으로 잘림 */
 }
 
 /* Gallery Section */

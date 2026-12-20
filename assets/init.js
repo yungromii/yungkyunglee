@@ -160,12 +160,6 @@ document.addEventListener("DOMContentLoaded", () => {
           item.style.display = filter === "all" || cats.includes(filter) ? "block" : "none";
         });
 
-        const section =
-          page === "gallery.html"
-            ? document.getElementById("gallery")
-            : document.getElementById("works");
-
-        if (section) section.style.display = "grid";
       }
 
       filters.forEach((button) => {

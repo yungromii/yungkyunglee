@@ -1,7 +1,3 @@
-.p2-page > header {
-    background-color: var(--portfolio-background);
-}
-
 .p2 {
     width: min(100% - 48px, 1040px);
     margin-inline: auto;

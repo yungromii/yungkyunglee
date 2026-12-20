@@ -5,7 +5,7 @@
 }
 
 .project-page > .portfolio-header {
-    background: var(--portfolio-background, #000);
+    background: transparent;
     color: var(--portfolio-text, #f5f5f5);
     padding-inline: var(--project-gutter);
 }
@@ -17,7 +17,7 @@
     max-width: none;
     min-height: auto;
     margin: 0;
-    padding: 64px var(--project-gutter) 58px;
+    padding: 22px var(--project-gutter) 58px;
 }
 
 .project-intro {

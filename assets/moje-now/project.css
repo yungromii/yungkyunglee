@@ -1,7 +1,3 @@
-.moje-page > header {
-    background-color: var(--portfolio-background);
-}
-
 .moje-now {
     width: min(1040px, 100% - 48px);
     padding-block: 82px 60px;
