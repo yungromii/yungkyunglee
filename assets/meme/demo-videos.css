@@ -9,10 +9,14 @@
     display: block;
     width: 100%;
     height: auto;
+    aspect-ratio: 16 / 9;
     background: #f7f3e8;
 }
 
+.meme-video-project #meme-controller-demo {
+    aspect-ratio: 9 / 16;
+}
+
 .meme-video-project .meme-universe-demo {
-    margin-top: var(--media-gap);
     background: #000;
 }
