@@ -23,7 +23,12 @@ html[lang="ko"] .portfolio-en {
 .portfolio-language {
     display: flex;
     align-items: center;
-    gap: 3px;
+}
+
+html[lang="en"] .portfolio-language button[data-language="en"],
+html[lang="ko"] .portfolio-language button[data-language="ko"],
+.portfolio-language > span {
+    display: none;
 }
 
 .portfolio-language button {
@@ -37,7 +42,7 @@ html[lang="ko"] .portfolio-en {
 }
 
 .portfolio-language button:hover,
-.portfolio-language button[aria-pressed="true"] {
+.portfolio-language button:focus-visible {
     text-decoration: underline;
     text-underline-offset: 3px;
 }

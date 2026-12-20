@@ -30,7 +30,11 @@
                 } catch {
                     // The current page can still switch languages.
                 }
+                const restoreFocus = document.activeElement === button;
                 applyLanguage();
+                if (restoreFocus) {
+                    document.querySelector(`.portfolio-language button:not([data-language="${language}"])`)?.focus();
+                }
             });
         });
         applyLanguage();
