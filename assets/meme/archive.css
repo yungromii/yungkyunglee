@@ -1,0 +1,25 @@
+header { background: #f5f5f5; }
+.meme { max-width: 1152px; margin: auto; padding: 70px 16px 64px; }
+.meme h1 { font: inherit; text-align: center; margin: 0 0 44px; }
+.meme section { padding: 0; margin: 0; }
+.meme section + section { margin-top: 84px; }
+.meme .intro, .meme h2, .meme .scenes { display:flex; align-items:center; }
+.meme .intro { justify-content:space-between; gap:10px; }
+.meme h2 { font-size:clamp(19px,3vw,32px); font-weight:400; line-height:1.25; gap:12px; }
+.meme small { font-size:12px; }
+.meme .intro a { color:inherit; text-decoration:underline; text-underline-offset:4px; font-size:13px; white-space:nowrap; }
+.meme p { line-height:1.7; word-break:keep-all; margin: 10px 0 18px; }
+.meme .frame { position:relative; overflow:hidden; aspect-ratio: 16 / 10; background:black; }
+.meme section + section .frame { background:#f7f3e8; }
+.meme iframe { position:absolute; inset:0; width:1440px; height:900px; border:0; transform-origin:top left; pointer-events:none; }
+.meme .scenes { gap:6px; flex-wrap:wrap; justify-content:center; margin-top:14px; }
+.meme button { cursor:pointer; color:#111; background:transparent; border:1px solid #aaa; border-radius:30px; padding:6px 14px; font:inherit; font-size:13px; }
+.meme button:hover { border-color:black; }
+.meme button[aria-pressed=true] { background:#111; color:white; border-color:#111; }
+@media(max-width:620px) {
+    .meme .frame { aspect-ratio: 10 / 9; }
+    .meme iframe { width:1000px; }
+    .meme .scenes { gap:5px; }
+    .meme button { padding:7px 10px; font-size:12px; }
+    .meme section + section { margin-top:55px; }
+}

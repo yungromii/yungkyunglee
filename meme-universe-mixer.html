@@ -8,6 +8,7 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
+    <link rel="stylesheet" href="assets/meme/archive.css">
 </head>
 <body>
     <header>
@@ -30,9 +31,44 @@
         </nav>
     </header>
 
-    <main class="project-title-page">
+    <main class="meme">
         <h1>Meme Universe-Mixer</h1>
+        <section aria-labelledby="universe">
+            <div class="intro">
+                <h2 id="universe"><small>01</small>Meme Universe</h2>
+                <a href="https://yungromii.github.io/meme-universe/" target="_blank" rel="noopener">사이트 탐색 ↗</a>
+            </div>
+            <p>밈을 한눈에 펼쳐 보고, 같은 밈에서 파생된 이미지들을 따라간다.</p>
+            <div class="frame" inert>
+                <iframe src="assets/meme/universe.html" title="Meme Universe 화면 기록" tabindex="-1" sandbox="allow-scripts"></iframe>
+            </div>
+            <div class="scenes" role="group" aria-label="Meme Universe 장면 선택">
+                <button type="button" aria-pressed="true">캔버스</button>
+                <button type="button" aria-pressed="false">갤러리</button>
+                <button type="button" aria-pressed="false">테이블</button>
+                <button type="button" aria-pressed="false">페페와 파생 이미지</button>
+            </div>
+        </section>
+        <section aria-labelledby="mixer">
+            <div class="intro">
+                <h2 id="mixer"><small>02</small>Meme Mixer</h2>
+                <a href="https://yungromii.github.io/meme-remix-game/" target="_blank" rel="noopener">직접 만들기 ↗</a>
+            </div>
+            <p>페페의 얼굴에 워작의 표정을 얹고, 소품과 문구, 배경을 골라 새로운 밈을 만든다.</p>
+            <div class="frame" inert>
+                <iframe src="assets/meme/mixer.html" title="Meme Mixer 화면 기록" tabindex="-1" sandbox="allow-scripts" loading="lazy"></iframe>
+            </div>
+            <div class="scenes" role="group" aria-label="Meme Mixer 장면 선택">
+                <button type="button" aria-pressed="true">Base</button>
+                <button type="button" aria-pressed="false">Face</button>
+                <button type="button" aria-pressed="false">Prop</button>
+                <button type="button" aria-pressed="false">Caption</button>
+                <button type="button" aria-pressed="false">Background</button>
+                <button type="button" aria-pressed="false">Done</button>
+            </div>
+        </section>
     </main>
+    <script src="assets/meme/archive.js"></script>
 
     <script src="assets/init.js"></script>
 </body>
