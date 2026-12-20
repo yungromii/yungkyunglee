@@ -48,8 +48,6 @@ document.addEventListener("DOMContentLoaded", () => {
         { src: "assets/gif/Ero.gif", alt: "Erotic Garden", href: "erotic-garden.html" },
        
        
-        { src: "assets/gif/C1.gif", alt: "Spring Festival", href: "cinecom-spring-2024.html" },
-        { src: "assets/gif/C.gif", alt: "Winter Festival", href: "cinecom-winter-2024.html" },
         { src: "assets/gif/10.1.gif", alt: "10.1", href: "10-1.html" }
        
       ];
