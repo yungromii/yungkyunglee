@@ -198,3 +198,15 @@
         --project-gutter: 12px;
     }
 }
+
+.project-page #project-container > .sewing-gallery {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: var(--media-gap);
+}
+
+@media (max-width: 680px) {
+    .project-page #project-container > .sewing-gallery {
+        grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+        gap: 8px;
+    }
+}
