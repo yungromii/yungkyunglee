@@ -110,7 +110,7 @@
 }
 
 .project-layout.cine-theatre .cine-sheets {
-    width: 100%;
+    width: 50%;
 }
 
 .project-layout .moje-feature {
@@ -124,6 +124,7 @@
 }
 
 .project-page #project-container > .nodeul-spreads {
+    width: 50%;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px 0;
     margin-top: 24px;
