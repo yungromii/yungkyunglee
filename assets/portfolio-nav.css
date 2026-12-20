@@ -47,25 +47,23 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
     text-underline-offset: 3px;
 }
 
-.portfolio-about {
-    width: min(600px, 100% - 40px);
-    margin: 0 auto;
-    padding: clamp(90px, 16vw, 180px) 0 60px;
+.portfolio-about .project-intro {
+    row-gap: 14px;
 }
 
-.portfolio-about h1 {
-    margin-bottom: 18px;
-    font-size: clamp(25px, 4vw, 45px);
-    font-weight: normal;
+.portfolio-about .about-contact {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 4px 12px;
+    margin: 0;
 }
 
-.portfolio-about ul {
-    list-style: none;
-    margin-top: 36px;
+.portfolio-about .about-contact dd {
+    min-width: 0;
+    margin: 0;
 }
 
-.portfolio-about a {
-    color: inherit;
+.portfolio-about .about-contact a {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
