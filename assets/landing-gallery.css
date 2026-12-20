@@ -47,10 +47,6 @@ body > header {
     text-underline-offset: 4px;
 }
 
-.gallery-row:last-child .gallery-work {
-    grid-column: 3 / span 7;
-}
-
 @media (max-width: 600px) {
     .landing-gallery {
         padding-top: 65px;
