@@ -1,0 +1,15 @@
+#works .work-item:has(img[data-animation]) {
+    position: relative;
+    transition: transform 180ms ease;
+}
+
+#works .work-item.is-previewing {
+    z-index: 1;
+    transform: scale(1.035);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #works .work-item.is-previewing {
+        transform: none;
+    }
+}
