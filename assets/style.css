@@ -514,3 +514,51 @@ zoom: 0.1583;
 #project-container .tab-content.active { 
   display: flex;
 }
+
+.work-title-cover,
+.project-title-page {
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.work-title-cover {
+    aspect-ratio: 877 / 620;
+    margin-bottom: calc(16px + 1.5em);
+    font-size: 12px;
+}
+
+.project-title-page {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 60px 20px;
+}
+
+.project-title-page h1 {
+    font-size: clamp(24px, 5vw, 64px);
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+.portfolio-series {
+    width: min(1120px, 100% - 32px);
+    margin: 0 auto;
+    padding: 64px 0 32px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+}
+
+.portfolio-series h1 {
+    font: inherit;
+    text-align: center;
+}
+
+.portfolio-series img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 86svh;
+    object-fit: contain;
+    cursor: zoom-in;
+}
