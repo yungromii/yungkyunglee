@@ -5,7 +5,7 @@
 
 #works .work-item.is-previewing {
     z-index: 1;
-    transform: scale(1.035);
+    transform: scale(1.09);
 }
 
 @media (prefers-reduced-motion: reduce) {
