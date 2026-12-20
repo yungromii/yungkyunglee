@@ -105,12 +105,15 @@
     justify-self: center;
 }
 
-.project-layout.cine-theatre > a {
-    width: 40%;
+.project-layout .cine-print-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: var(--media-gap);
 }
 
-.project-layout.cine-theatre .cine-sheets {
-    width: 50%;
+.project-layout .cine-print-grid .cine-sheets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .project-layout .moje-feature {
@@ -124,14 +127,27 @@
 }
 
 .project-page #project-container > .nodeul-spreads {
-    width: 50%;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px 0;
-    margin-top: 24px;
+    align-items: center;
+    gap: var(--media-gap);
+    margin-top: var(--media-gap);
 }
 
-.project-layout .nodeul-spreads > .book {
-    align-self: center;
+.project-layout .nodeul-spread {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+}
+
+.project-layout .nodeul-spread > .imagee-item {
+    width: 100%;
+    min-width: 0;
+    zoom: 1;
+}
+
+.project-layout .nodeul-band {
+    align-items: center;
+    gap: var(--media-gap);
 }
 
 @media (max-width: 680px) {
@@ -158,8 +174,16 @@
         grid-template-columns: minmax(0, 1fr);
     }
 
+    .project-layout .cine-print-grid,
+    .project-page #project-container > .nodeul-spreads {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-layout .cine-print-grid .cine-sheets {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .project-layout .street-angels-media > .sticker,
-    .project-layout.cine-theatre > a,
     .project-layout .moje-back {
         width: 58%;
     }
