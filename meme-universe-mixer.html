@@ -8,7 +8,7 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
-    <link rel="stylesheet" href="assets/meme/archive.css">
+    <link rel="stylesheet" href="assets/meme/demo-videos.css">
     <link rel="stylesheet" href="assets/portfolio-nav.css">
     <script src="assets/portfolio-language.js"></script>
     <link rel="stylesheet" href="assets/project-layout.css">
@@ -27,54 +27,16 @@
         </nav>
     </header>
 
-    <main class="project-layout meme">
-        <div class="project-intro">
-            <div class="project-heading">
-                <h1>Meme Universe-Mixer</h1>
-                <p><span class="portfolio-en" lang="en">Web</span><span class="portfolio-ko" lang="ko">웹</span></p>
-            </div>
-            <div class="project-copy">
-                <p><span class="portfolio-en" lang="en">Explore a collection of memes and trace the variants that grew out of each one.</span><span class="portfolio-ko" lang="ko">밈을 한눈에 펼쳐 보고, 같은 밈에서 파생된 이미지들을 따라간다.</span></p>
-                <p><span class="portfolio-en" lang="en">Put Wojak’s expression on Pepe, then choose props, a caption, and a background to make a new meme.</span><span class="portfolio-ko" lang="ko">페페의 얼굴에 워작의 표정을 얹고, 소품과 문구, 배경을 골라 새로운 밈을 만든다.</span></p>
-            </div>
+    <main class="project-layout meme-video-project" aria-label="Meme Universe-Mixer">
+        <div class="meme-mixer-pair" role="group" aria-label="Meme Mixer and phone controller">
+            <video id="meme-mixer-demo" src="assets/meme/meme-mixer-2x.mp4" width="1280" height="720"
+                   aria-label="Meme Mixer" autoplay muted loop playsinline controls preload="auto"></video>
+            <video id="meme-controller-demo" src="assets/meme/meme-mixer-controller-2x.mp4" width="720" height="1280"
+                   aria-label="Meme Mixer phone controller" autoplay muted loop playsinline preload="auto"></video>
         </div>
-        <section aria-labelledby="universe">
-            <div class="intro">
-                <h2 id="universe"><small>01</small>Meme Universe</h2>
-                <a href="https://yungromii.github.io/meme-universe/" target="_blank" rel="noopener"><span class="portfolio-en" lang="en">Explore site ↗</span><span class="portfolio-ko" lang="ko">사이트 탐색 ↗</span></a>
-            </div>
-            
-            <div class="frame" inert>
-                <iframe src="assets/meme/universe.html" title="Meme Universe 화면 기록" tabindex="-1" sandbox="allow-scripts"></iframe>
-            </div>
-            <div class="scenes" role="group" aria-label="Meme Universe 장면 선택">
-                <button type="button" aria-pressed="true"><span class="portfolio-en" lang="en">Canvas</span><span class="portfolio-ko" lang="ko">캔버스</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Gallery</span><span class="portfolio-ko" lang="ko">갤러리</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Table</span><span class="portfolio-ko" lang="ko">테이블</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Pepe and variants</span><span class="portfolio-ko" lang="ko">페페와 파생 이미지</span></button>
-            </div>
-        </section>
-        <section aria-labelledby="mixer">
-            <div class="intro">
-                <h2 id="mixer"><small>02</small>Meme Mixer</h2>
-                <a href="https://yungromii.github.io/meme-remix-game/" target="_blank" rel="noopener"><span class="portfolio-en" lang="en">Try the mixer ↗</span><span class="portfolio-ko" lang="ko">직접 만들기 ↗</span></a>
-            </div>
-            
-            <div class="frame" inert>
-                <iframe src="assets/meme/mixer.html" title="Meme Mixer 화면 기록" tabindex="-1" sandbox="allow-scripts" loading="lazy"></iframe>
-            </div>
-            <div class="scenes" role="group" aria-label="Meme Mixer 장면 선택">
-                <button type="button" aria-pressed="true"><span class="portfolio-en" lang="en">Base</span><span class="portfolio-ko" lang="ko">베이스</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Face</span><span class="portfolio-ko" lang="ko">얼굴</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Prop</span><span class="portfolio-ko" lang="ko">소품</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Caption</span><span class="portfolio-ko" lang="ko">문구</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Background</span><span class="portfolio-ko" lang="ko">배경</span></button>
-                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Done</span><span class="portfolio-ko" lang="ko">완성</span></button>
-            </div>
-        </section>
+        <video class="meme-universe-demo" src="assets/meme/meme-universe-2x.mp4" width="1280" height="720"
+               aria-label="Meme Universe" autoplay muted loop playsinline controls preload="metadata"></video>
     </main>
-    <script src="assets/meme/archive.js"></script>
-
-    <script src="assets/init.js"></script>
+    <script src="assets/meme/demo-videos.js"></script>
 </body>
 </html>
