@@ -246,8 +246,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // ---------------------------
   try {
     document.querySelectorAll("video").forEach((v) => {
-      // muted 속성이 있더라도 JS에서 해제 시도
-      v.muted = false;
+      // 무음으로 지정된 작품은 자동재생 중에도 음소거 유지
+      v.muted = v.hasAttribute("data-silent");
 
       // autoplay/loop면 재생 시도 (정책으로 막힐 수 있음)
       if (v.hasAttribute("autoplay") || v.hasAttribute("loop")) {

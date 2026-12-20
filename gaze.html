@@ -32,31 +32,15 @@
 
     <main class="portfolio-series">
         <h1>Gaze</h1>
-        <video src="assets/vid/gaze.mp4" poster="assets/img/thb/gaze.jpg"
-               width="1920" height="1080" style="display:block;width:100%;height:auto;max-height:82svh"
-               autoplay muted loop playsinline controls preload="auto" aria-label="Gaze 전시 영상">
-            <a href="assets/vid/gaze.mp4">Gaze 영상 보기</a>
-        </video>
-        <script>
-            const film = document.querySelector('main video');
-            function startFilm() {
-                if (document.hidden || !film.paused) return;
-                film.muted = true;
-                film.play().catch(() => {
-                    // Keep native controls available if autoplay is blocked.
-                    film.controls = true;
-                });
-            }
-            film.addEventListener('playing', () => {
-                document.removeEventListener('visibilitychange', startFilm);
-                film.removeEventListener('canplay', startFilm);
-            }, { once: true });
-            document.addEventListener('visibilitychange', startFilm);
-            film.addEventListener('canplay', startFilm);
-            startFilm();
-        </script>
+        <div class="video-container">
+            <video autoplay muted loop playsinline data-silent poster="assets/img/thb/gaze.jpg"
+                   aria-label="Gaze 전시 영상" style="max-height:82svh;z-index:auto">
+                <source src="assets/vid/gaze.mp4" type="video/mp4">
+                <a href="assets/vid/gaze.mp4">Gaze 영상 보기</a>
+            </video>
+        </div>
     </main>
 
-    <script src="assets/init.js"></script>
+    <script src="assets/init.js?v=gaze-silent-1"></script>
 </body>
 </html>
