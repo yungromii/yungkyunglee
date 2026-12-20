@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="assets/landing-gallery.css?v=open-gallery">
     <link rel="stylesheet" href="assets/portfolio-nav.css">
     <script src="assets/portfolio-language.js"></script>
+    <link rel="stylesheet" href="assets/portfolio-arrangement.css">
 </head>
 <body>
     <header class="portfolio-header">
@@ -23,35 +24,34 @@
         </nav>
     </header>
 
-    <main class="landing-gallery" aria-label="Home">
-        <div class="gallery-row">
-            <a class="gallery-work" href="romi-night.html" style="--span: 7" aria-label="Romi Night">
-                <img src="assets/img/romi-night/1.jpg" alt="" decoding="async">
-                <span class="gallery-caption">Romi Night</span>
-            </a>
-            <a class="gallery-work" href="type-romi.html" style="--span: 5" aria-label="Type ROMI">
-                <img src="assets/img/type-romi/1.jpg" alt="" decoding="async">
-                <span class="gallery-caption">Type ROMI</span>
-            </a>
-        </div>
-
-        <div class="gallery-row">
-            <a class="gallery-work" href="moje-now.html" style="--span: 5">
-                <img src="assets/moje-now/poster.webp" width="1103" height="1606" alt="" loading="lazy" decoding="async">
-                <span class="gallery-caption"><span class="portfolio-en" lang="en">Moje Now</span><span class="portfolio-ko" lang="ko">모제 노우</span></span>
-            </a>
-            <a class="gallery-work" href="cine-theatre.html" style="--span: 7">
-                <img src="assets/cine-theatre/thumb-srgb.webp" alt="" loading="lazy" decoding="async">
-                <span class="gallery-caption"><span class="portfolio-en" lang="en">Ciné-théâtre</span><span class="portfolio-ko" lang="ko">씨네 테아트르</span></span>
-            </a>
-        </div>
-
-        <div class="gallery-row">
-            <a class="gallery-work" href="gaze.html" style="--span: 7" aria-label="Gaze">
-                <img src="assets/gif/Gaze.gif" alt="" loading="lazy" decoding="async">
-                <span class="gallery-caption">Gaze</span>
-            </a>
-        </div>
+    <main class="landing-gallery home-objects" aria-label="Home">
+        <a class="home-object home-object--portrait" href="moje-now.html" style="--offset: 0">
+            <img src="assets/moje-now/poster.webp" alt="모제 노우 포스터" decoding="async">
+        </a>
+        <a class="home-object home-object--wide" href="romi-night.html" style="--offset: 1">
+            <img src="assets/home/home-brochure.webp" alt="Romi Night 브로슈어" decoding="async">
+        </a>
+        <a class="home-object home-object--portrait" href="cine-theatre.html" style="--offset: 2">
+            <img src="assets/cine-theatre/poster-web.webp" alt="씨네 테아트르 포스터" decoding="async">
+        </a>
+        <a class="home-object home-object--spread" href="type-romi.html" style="--offset: 2">
+            <img src="assets/home/home-type-book.webp" alt="Type ROMI 책 펼침면" decoding="async">
+        </a>
+        <a class="home-object home-object--book" href="moje-now.html" style="--offset: 0">
+            <img src="assets/moje-now/booklet-front.webp" alt="모제 노우 프로그램북" decoding="async">
+        </a>
+        <a class="home-object home-object--sheet" href="cine-theatre.html" style="--offset: 1">
+            <img src="assets/cine-theatre/sheet-5.webp" alt="씨네 테아트르 상영작 소개지" decoding="async">
+        </a>
+        <a class="home-object home-object--wide" href="romi-night.html" style="--offset: 0">
+            <img src="assets/home/home-posters.webp" alt="Romi Night 포스터 시리즈" decoding="async">
+        </a>
+        <a class="home-object home-object--spread" href="moje-now.html" style="--offset: 1">
+            <img src="assets/moje-now/program.webp" alt="모제 노우 프로그램북 펼침면" decoding="async">
+        </a>
+        <a class="home-object home-object--wide" href="romi-night.html" style="--offset: 2">
+            <img src="assets/img/romi-night/6.jpg" alt="Romi Night 인쇄물" decoding="async">
+        </a>
     </main>
 </body>
 </html>

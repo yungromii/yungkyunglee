@@ -1,0 +1,171 @@
+/* Small printed objects on the landing page. */
+.landing-gallery.home-objects {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    justify-items: center;
+    max-width: 1040px;
+    gap: clamp(28px, 5vw, 68px) clamp(16px, 4vw, 58px);
+    padding-top: clamp(34px, 7vw, 100px);
+}
+
+.home-object {
+    display: block;
+    width: min(100%, var(--paper-width, 230px));
+    margin-block-start: calc(var(--offset) * 16px);
+    transition: transform 180ms ease;
+}
+
+.home-object--portrait { --paper-width: 168px; }
+.home-object--book { --paper-width: 126px; }
+.home-object--sheet { --paper-width: 112px; }
+.home-object--spread { --paper-width: 207px; }
+
+.home-object img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.home-object:hover,
+.home-object:focus-visible {
+    transform: translateY(-4px);
+}
+
+/* Screen projects share one frame size in Works. */
+#works .screen-work > img,
+#works .work-video-preview {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+.work-video-preview {
+    position: relative;
+}
+
+#works .work-video-preview > img,
+#works .work-video-preview > video {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#works .work-video-preview > video {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#works .work-video-preview > video.is-playing {
+    opacity: 1;
+}
+
+.project-copy .project-live-link {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.project-page #project-container > .sewing-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: clamp(12px, 2vw, 24px);
+}
+
+.project-layout .sewing-gallery > img {
+    flex: 0 0 auto;
+    width: min(100%, calc(var(--item-width) * var(--sewing-scale, 1)));
+}
+
+.project-page #project-container > .romi-world-lead,
+.project-page #project-container > .romi-world-editions {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+}
+
+.project-layout .romi-world-lead > .wideposter {
+    grid-column: span 2;
+}
+
+.project-page #project-container > .outfit-media {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.project-layout .outfit-media > .wideposter {
+    grid-column: auto;
+}
+
+.project-layout .street-angels-media > .sticker {
+    width: min(30%, 300px);
+    justify-self: center;
+}
+
+.project-layout.cine-theatre > a {
+    width: 40%;
+}
+
+.project-layout.cine-theatre .cine-sheets {
+    width: 100%;
+}
+
+.project-layout .moje-feature {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.45fr);
+    align-items: start;
+}
+
+.project-layout .moje-back {
+    width: min(40%, 440px);
+    margin-top: var(--media-gap);
+}
+
+.project-page #project-container > .nodeul-spreads {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 0;
+    margin-top: 24px;
+}
+
+.project-layout .nodeul-spreads > .book {
+    align-self: center;
+}
+
+@media (max-width: 680px) {
+    .landing-gallery.home-objects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 20px;
+    }
+
+    #works .screen-work {
+        width: 100%;
+    }
+
+    .project-page #project-container > .sewing-gallery {
+        --sewing-scale: .68;
+    }
+
+    .project-page #project-container > .romi-world-lead,
+    .project-page #project-container > .romi-world-editions,
+    .project-page #project-container > .outfit-media {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-layout .moje-feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-layout .street-angels-media > .sticker,
+    .project-layout.cine-theatre > a,
+    .project-layout .moje-back {
+        width: 58%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-object { transition: none; }
+    .home-object:hover,
+    .home-object:focus-visible { transform: none; }
+}
