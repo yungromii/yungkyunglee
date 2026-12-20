@@ -5,7 +5,8 @@
 }
 
 .project-page > .portfolio-header {
-    background: var(--portfolio-background);
+    background: var(--portfolio-background, #000);
+    color: var(--portfolio-text, #f5f5f5);
     padding-inline: var(--project-gutter);
 }
 
@@ -143,6 +144,33 @@
     max-height: none;
 }
 
+.project-layout .media-section--centered > .imagee-item {
+    width: 50%;
+    justify-self: center;
+}
+
+.project-page #project-container > .media-section--romi-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr) minmax(0, 1fr);
+    grid-template-areas: "postcard-left poster postcard-right";
+    align-items: center;
+}
+
+.project-layout .media-section--romi-hero > .wideposter {
+    grid-area: poster;
+}
+
+.project-layout .romi-hero-left {
+    grid-area: postcard-left;
+}
+
+.project-layout .romi-hero-right {
+    grid-area: postcard-right;
+}
+
+.project-page #project-container > .media-section--stacked {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 @media (max-width: 680px) {
     .project-intro {
         grid-template-columns: 1fr;
@@ -152,6 +180,16 @@
     .project-layout.p2 .p2-gallery > .p2-screens:first-child,
     .project-page #project-container > .media-section {
         grid-template-columns: minmax(0, 1fr);
+    }
+    .project-layout .media-section--centered > .imagee-item {
+        width: 88%;
+    }
+
+    .project-page #project-container > .media-section--romi-hero {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "poster poster"
+            "postcard-left postcard-right";
     }
 }
 
