@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="assets/style.css">
@@ -9,24 +9,19 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
     <link rel="stylesheet" href="assets/meme/archive.css">
+    <link rel="stylesheet" href="assets/portfolio-nav.css">
+    <script src="assets/portfolio-language.js"></script>
 </head>
 <body>
-    <header>
-        <!-- 왼쪽 끝에 위치하는 이름 탭 -->
-        <div class="contact-info">
-            <span class="name-hover">Yungkyung Lee</span>
-            <div class="hover-box">
-                <span>Yung Kyung Lee <a href="mailto:hamsterdoll@snu.ac.kr">hamsterdoll@snu.ac.kr</a></span>
-                <span>IG: <a href="https://instagram.com/yungromiii" target="_blank">@yungromiii</a></span>
-            </div>
-        </div>
-
-        <!-- 오른쪽 끝에 위치하는 네비게이션 메뉴 -->
-        <nav>
+    <header class="portfolio-header">
+        <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="index.html" id="home-link">home</a></li>
-                <li><a href="works.html" id="works-link" class="active-link">works</a></li>
-                
+                <li><a href="index.html" id="home-link"><span class="portfolio-en" lang="en">home</span><span class="portfolio-ko" lang="ko">홈</span></a></li>
+                <li><a href="works.html" id="works-link"><span class="portfolio-en" lang="en">works</span><span class="portfolio-ko" lang="ko">작업</span></a></li>
+                <li class="portfolio-language" role="group" aria-label="Language / 언어">
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">eng</button><span aria-hidden="true">/</span><button type="button" data-language="ko" lang="ko" aria-label="한국어" aria-pressed="false">한</button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -36,35 +31,35 @@
         <section aria-labelledby="universe">
             <div class="intro">
                 <h2 id="universe"><small>01</small>Meme Universe</h2>
-                <a href="https://yungromii.github.io/meme-universe/" target="_blank" rel="noopener">사이트 탐색 ↗</a>
+                <a href="https://yungromii.github.io/meme-universe/" target="_blank" rel="noopener"><span class="portfolio-en" lang="en">Explore site ↗</span><span class="portfolio-ko" lang="ko">사이트 탐색 ↗</span></a>
             </div>
-            <p>밈을 한눈에 펼쳐 보고, 같은 밈에서 파생된 이미지들을 따라간다.</p>
+            <p><span class="portfolio-en" lang="en">Explore a collection of memes and trace the variants that grew out of each one.</span><span class="portfolio-ko" lang="ko">밈을 한눈에 펼쳐 보고, 같은 밈에서 파생된 이미지들을 따라간다.</span></p>
             <div class="frame" inert>
                 <iframe src="assets/meme/universe.html" title="Meme Universe 화면 기록" tabindex="-1" sandbox="allow-scripts"></iframe>
             </div>
             <div class="scenes" role="group" aria-label="Meme Universe 장면 선택">
-                <button type="button" aria-pressed="true">캔버스</button>
-                <button type="button" aria-pressed="false">갤러리</button>
-                <button type="button" aria-pressed="false">테이블</button>
-                <button type="button" aria-pressed="false">페페와 파생 이미지</button>
+                <button type="button" aria-pressed="true"><span class="portfolio-en" lang="en">Canvas</span><span class="portfolio-ko" lang="ko">캔버스</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Gallery</span><span class="portfolio-ko" lang="ko">갤러리</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Table</span><span class="portfolio-ko" lang="ko">테이블</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Pepe and variants</span><span class="portfolio-ko" lang="ko">페페와 파생 이미지</span></button>
             </div>
         </section>
         <section aria-labelledby="mixer">
             <div class="intro">
                 <h2 id="mixer"><small>02</small>Meme Mixer</h2>
-                <a href="https://yungromii.github.io/meme-remix-game/" target="_blank" rel="noopener">직접 만들기 ↗</a>
+                <a href="https://yungromii.github.io/meme-remix-game/" target="_blank" rel="noopener"><span class="portfolio-en" lang="en">Try the mixer ↗</span><span class="portfolio-ko" lang="ko">직접 만들기 ↗</span></a>
             </div>
-            <p>페페의 얼굴에 워작의 표정을 얹고, 소품과 문구, 배경을 골라 새로운 밈을 만든다.</p>
+            <p><span class="portfolio-en" lang="en">Put Wojak’s expression on Pepe, then choose props, a caption, and a background to make a new meme.</span><span class="portfolio-ko" lang="ko">페페의 얼굴에 워작의 표정을 얹고, 소품과 문구, 배경을 골라 새로운 밈을 만든다.</span></p>
             <div class="frame" inert>
                 <iframe src="assets/meme/mixer.html" title="Meme Mixer 화면 기록" tabindex="-1" sandbox="allow-scripts" loading="lazy"></iframe>
             </div>
             <div class="scenes" role="group" aria-label="Meme Mixer 장면 선택">
-                <button type="button" aria-pressed="true">Base</button>
-                <button type="button" aria-pressed="false">Face</button>
-                <button type="button" aria-pressed="false">Prop</button>
-                <button type="button" aria-pressed="false">Caption</button>
-                <button type="button" aria-pressed="false">Background</button>
-                <button type="button" aria-pressed="false">Done</button>
+                <button type="button" aria-pressed="true"><span class="portfolio-en" lang="en">Base</span><span class="portfolio-ko" lang="ko">베이스</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Face</span><span class="portfolio-ko" lang="ko">얼굴</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Prop</span><span class="portfolio-ko" lang="ko">소품</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Caption</span><span class="portfolio-ko" lang="ko">문구</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Background</span><span class="portfolio-ko" lang="ko">배경</span></button>
+                <button type="button" aria-pressed="false"><span class="portfolio-en" lang="en">Done</span><span class="portfolio-ko" lang="ko">완성</span></button>
             </div>
         </section>
     </main>

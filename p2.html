@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="assets/style.css">
@@ -8,24 +8,19 @@
 
     <meta name="description" content="P2는 날짜와 시간이 만나는 점을 찍어 한 달의 활동을 색과 선으로 기록하는 웹 도구다.">
     <link rel="stylesheet" href="assets/p2/case-study.css">
+    <link rel="stylesheet" href="assets/portfolio-nav.css">
+    <script src="assets/portfolio-language.js"></script>
 </head>
 <body class="p2-page">
-    <header>
-        <!-- 왼쪽 끝에 위치하는 이름 탭 -->
-        <div class="contact-info">
-            <span class="name-hover">Yungkyung Lee</span>
-            <div class="hover-box">
-                <span>Yung Kyung Lee <a href="mailto:hamsterdoll@snu.ac.kr">hamsterdoll@snu.ac.kr</a></span>
-                <span>IG: <a href="https://instagram.com/yungromiii" target="_blank">@yungromiii</a></span>
-            </div>
-        </div>
-
-        <!-- 오른쪽 끝에 위치하는 네비게이션 메뉴 -->
-        <nav>
+    <header class="portfolio-header">
+        <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="index.html" id="home-link">home</a></li>
-                <li><a href="works.html" id="works-link" class="active-link">works</a></li>
-                
+                <li><a href="index.html" id="home-link"><span class="portfolio-en" lang="en">home</span><span class="portfolio-ko" lang="ko">홈</span></a></li>
+                <li><a href="works.html" id="works-link"><span class="portfolio-en" lang="en">works</span><span class="portfolio-ko" lang="ko">작업</span></a></li>
+                <li class="portfolio-language" role="group" aria-label="Language / 언어">
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">eng</button><span aria-hidden="true">/</span><button type="button" data-language="ko" lang="ko" aria-label="한국어" aria-pressed="false">한</button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -33,10 +28,10 @@
     <main class="p2">
         <div class="p2-copy">
             <h1>P2</h1>
-            <p>한 달 동안의 활동을 색과 선으로 그리는 웹 도구. 날짜와 시간이 만나는 점을 찍어 하루의 리듬을 기록한다.</p>
-            <a class="p2-link" href="https://yungromii.github.io/vd-comp/P2/">프로토타입 열기 <span aria-hidden="true">↗</span></a>
-            <p>P1에서는 활동이 바뀌는 시각을 점으로 표시하고 같은 날의 점을 세로선으로 이었다. P2에서는 왼쪽에서 활동을 고르고 격자에서 시작과 끝 시각을 눌러 같은 방식으로 직접 기록할 수 있다.</p>
-            <p>오른쪽 탭에서 P1의 10월 기록을 열거나, 빈 격자인 <span lang="en">custom</span>에서 시작할 수 있다. <span lang="en">+ id</span>를 누르면 이름을 붙인 새 탭이 열린다.</p>
+            <p><span class="portfolio-en" lang="en">A web tool for tracing a month of activity in color and lines. Mark points where dates and times meet to record the rhythm of each day.</span><span class="portfolio-ko" lang="ko">한 달 동안의 활동을 색과 선으로 그리는 웹 도구. 날짜와 시간이 만나는 점을 찍어 하루의 리듬을 기록한다.</span></p>
+            <a class="p2-link" href="https://yungromii.github.io/vd-comp/P2/"><span class="portfolio-en" lang="en">Open prototype </span><span class="portfolio-ko" lang="ko">프로토타입 열기 </span><span aria-hidden="true">↗</span></a>
+            <p><span class="portfolio-en" lang="en">In P1, I marked each change in activity with a dot and joined the dots for each day with vertical lines. In P2, choose an activity on the left, then click the start and end times on the grid to make your own record.</span><span class="portfolio-ko" lang="ko">P1에서는 활동이 바뀌는 시각을 점으로 표시하고 같은 날의 점을 세로선으로 이었다. P2에서는 왼쪽에서 활동을 고르고 격자에서 시작과 끝 시각을 눌러 같은 방식으로 직접 기록할 수 있다.</span></p>
+            <p><span class="portfolio-en" lang="en">Use the tabs on the right to open the October record from P1 or start with the empty custom grid. Select + id to create and name a new tab.</span><span class="portfolio-ko" lang="ko">오른쪽 탭에서 P1의 10월 기록을 열거나, 빈 격자인 <span lang="en">custom</span>에서 시작할 수 있다. <span lang="en">+ id</span>를 누르면 이름을 붙인 새 탭이 열린다.</span></p>
         </div>
 
         <div class="p2-gallery" role="group" aria-label="P1과 P2 작업 이미지">

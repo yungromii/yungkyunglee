@@ -8,36 +8,31 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
+    <link rel="stylesheet" href="assets/portfolio-nav.css">
+    <script src="assets/portfolio-language.js"></script>
 </head>
 <body>
-    <header>
-        <div class="contact-info">
-            <span class="name-hover">Yungkyung Lee</span>
-            <div class="hover-box">
-                <span>Yung Kyung Lee <a href="mailto:hamsterdoll@snu.ac.kr">hamsterdoll@snu.ac.kr</a></span>
-                <span>IG: <a href="https://instagram.com/yungromiii" target="_blank">@yungromiii</a></span>
-            </div>
-        </div>
-
-        <nav>
+    <header class="portfolio-header">
+        <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="index.html" id="home-link">home</a></li>
-                <li><a href="works.html" id="works-link">works</a></li>
-                
+                <li><a href="index.html" id="home-link"><span class="portfolio-en" lang="en">home</span><span class="portfolio-ko" lang="ko">홈</span></a></li>
+                <li><a href="works.html" id="works-link" class="active-link" aria-current="page"><span class="portfolio-en" lang="en">works</span><span class="portfolio-ko" lang="ko">작업</span></a></li>
+                <li class="portfolio-language" role="group" aria-label="Language / 언어">
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">eng</button><span aria-hidden="true">/</span><button type="button" data-language="ko" lang="ko" aria-label="한국어" aria-pressed="false">한</button>
+                </li>
             </ul>
         </nav>
-
-
     </header>
 
     <div id="category-filters">
         <button data-filter="3d">3D</button>
-        <button data-filter="print">PRINT</button>
-        <button data-filter="goods">GOODS</button>
-        <button data-filter="identity">IDENTITY</button>
-        <button data-filter="animation">ANIMATION</button>
-        <button data-filter="web">WEB</button>
-        <button data-filter="romi">CHARACTER</button>
+        <button data-filter="print"><span class="portfolio-en" lang="en">PRINT</span><span class="portfolio-ko" lang="ko">인쇄</span></button>
+        <button data-filter="goods"><span class="portfolio-en" lang="en">GOODS</span><span class="portfolio-ko" lang="ko">굿즈</span></button>
+        <button data-filter="identity"><span class="portfolio-en" lang="en">IDENTITY</span><span class="portfolio-ko" lang="ko">아이덴티티</span></button>
+        <button data-filter="animation"><span class="portfolio-en" lang="en">ANIMATION</span><span class="portfolio-ko" lang="ko">애니메이션</span></button>
+        <button data-filter="web"><span class="portfolio-en" lang="en">WEB</span><span class="portfolio-ko" lang="ko">웹</span></button>
+        <button data-filter="romi"><span class="portfolio-en" lang="en">CHARACTER</span><span class="portfolio-ko" lang="ko">캐릭터</span></button>
        
     </div>
     
@@ -74,12 +69,12 @@
         </a>
 
         <a href="moje-now.html" class="work-item" data-categories="">
-            <span class="work-title-cover">모제 노우</span>
+            <span class="work-title-cover"><span class="portfolio-en" lang="en">Moje Now</span><span class="portfolio-ko" lang="ko">모제 노우</span></span>
         </a>
 
         <a href="cine-theatre.html" class="work-item" data-categories="print identity">
             <img src="assets/cine-theatre/thumb.webp" alt="" style="object-fit:contain">
-            <p class="no-margin">씨네 테아트르</p>
+            <p class="no-margin"><span class="portfolio-en" lang="en">Ciné-théâtre</span><span class="portfolio-ko" lang="ko">씨네 테아트르</span></p>
         </a>
 
         <a href="romis-outfit.html" class="work-item" data-categories="romi web goods">
@@ -104,7 +99,7 @@
 
         <a href="terayama.html" class="work-item" data-categories="print">
             <img src="assets/img/thb/terayama.jpg" alt="terayama">
-            <p class="no-margin">Terayama Shuji 展</p>
+            <p class="no-margin"><span class="portfolio-en" lang="en">Terayama Shūji Exhibition</span><span class="portfolio-ko" lang="ko">Terayama Shuji 展</span></p>
         </a>
 
          <a href="street-angels.html" class="work-item" data-categories="romi animation goods">
@@ -124,7 +119,7 @@
 
         <a href="10-1.html" class="work-item" data-categories="web">
             <img src="assets/gif/10.1.gif" alt="10.1">
-            <p class="no-margin">10월 1일 : 국군의 날</p>
+            <p class="no-margin"><span class="portfolio-en" lang="en">October 1: Armed Forces Day</span><span class="portfolio-ko" lang="ko">10월 1일 : 국군의 날</span></p>
         </a>
 
 

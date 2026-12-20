@@ -1,0 +1,77 @@
+html[lang="en"] .portfolio-ko,
+html[lang="ko"] .portfolio-en {
+    display: none !important;
+}
+
+.portfolio-header nav ul {
+    align-items: center;
+    gap: clamp(12px, 2.5vw, 30px);
+}
+
+.portfolio-header .portfolio-name {
+    color: #111;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 160ms ease;
+}
+
+.portfolio-header .portfolio-name:hover,
+.portfolio-header .portfolio-name:focus-visible {
+    color: #b33e57;
+}
+
+.portfolio-language {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.portfolio-language button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    padding: 5px 2px;
+    cursor: pointer;
+}
+
+.portfolio-language button:hover,
+.portfolio-language button[aria-pressed="true"] {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.portfolio-about {
+    width: min(600px, 100% - 40px);
+    margin: 0 auto;
+    padding: clamp(90px, 16vw, 180px) 0 60px;
+}
+
+.portfolio-about h1 {
+    margin-bottom: 18px;
+    font-size: clamp(25px, 4vw, 45px);
+    font-weight: normal;
+}
+
+.portfolio-about ul {
+    list-style: none;
+    margin-top: 36px;
+}
+
+.portfolio-about a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 360px) {
+    header.portfolio-header {
+        padding-inline: 12px;
+        font-size: 12px;
+    }
+
+    .portfolio-header nav ul {
+        gap: 9px;
+    }
+}

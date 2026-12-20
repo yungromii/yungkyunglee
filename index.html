@@ -6,28 +6,21 @@
     <title>Yungkyung Lee</title>
     <link rel="stylesheet" type="text/css" href="assets/style.css">
     <link rel="stylesheet" href="assets/landing-gallery.css?v=home">
+    <link rel="stylesheet" href="assets/portfolio-nav.css">
+    <script src="assets/portfolio-language.js"></script>
 </head>
 <body>
-    <header>
-        
-    <!-- 왼쪽 끝에 위치하는 이름 탭 -->
-    <div class="contact-info">
-        <span class="name-hover">Yungkyung Lee</span>
-        <div class="hover-box">
-            <span>Yung Kyung Lee <a href="mailto:hamsterdoll@snu.ac.kr">hamsterdoll@snu.ac.kr</a></span>
-            <span>IG: <a href="https://instagram.com/yungromiii" target="_blank">@yungromiii</a></span>
-        </div>
-    </div>
-
-    <!-- 오른쪽 끝에 위치하는 네비게이션 메뉴 -->
-    <nav>
-        <ul>
-            <li><a href="index.html" id="home-link" class="active-link" aria-current="page">home</a></li>
-            <li><a href="works.html" id="works-link">works</a></li>
-            
-        </ul>
-    </nav>
-
+    <header class="portfolio-header">
+        <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" id="home-link" class="active-link" aria-current="page"><span class="portfolio-en" lang="en">home</span><span class="portfolio-ko" lang="ko">홈</span></a></li>
+                <li><a href="works.html" id="works-link"><span class="portfolio-en" lang="en">works</span><span class="portfolio-ko" lang="ko">작업</span></a></li>
+                <li class="portfolio-language" role="group" aria-label="Language / 언어">
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">eng</button><span aria-hidden="true">/</span><button type="button" data-language="ko" lang="ko" aria-label="한국어" aria-pressed="false">한</button>
+                </li>
+            </ul>
+        </nav>
     </header>
 
     <main class="landing-gallery" aria-label="Home">
@@ -47,9 +40,9 @@
                 <img src="assets/gif/Gaze.gif" alt="" loading="lazy" decoding="async">
                 <span>Gaze</span>
             </a>
-            <a class="gallery-work" href="cine-theatre.html" style="--span: 4" aria-label="씨네 테아트르">
+            <a class="gallery-work" href="cine-theatre.html" style="--span: 4">
                 <img src="assets/cine-theatre/thumb.webp" alt="" loading="lazy" decoding="async">
-                <span>씨네 테아트르</span>
+                <span><span class="portfolio-en" lang="en">Ciné-théâtre</span><span class="portfolio-ko" lang="ko">씨네 테아트르</span></span>
             </a>
         </div>
 
@@ -69,7 +62,7 @@
                 <span>photobook</span>
             </a>
             <a class="gallery-work" href="moje-now.html" style="--span: 3">
-                <span>모제 노우</span>
+                <span><span class="portfolio-en" lang="en">Moje Now</span><span class="portfolio-ko" lang="ko">모제 노우</span></span>
             </a>
         </div>
     </main>

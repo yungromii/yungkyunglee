@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="assets/style.css">
@@ -8,24 +8,19 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
+    <link rel="stylesheet" href="assets/portfolio-nav.css">
+    <script src="assets/portfolio-language.js"></script>
 </head>
 <body>
-    <header>
-        <!-- 왼쪽 끝에 위치하는 이름 탭 -->
-        <div class="contact-info">
-            <span class="name-hover">Yungkyung Lee</span>
-            <div class="hover-box">
-                <span>Yung Kyung Lee <a href="mailto:hamsterdoll@snu.ac.kr">hamsterdoll@snu.ac.kr</a></span>
-                <span>IG: <a href="https://instagram.com/yungromiii" target="_blank">@yungromiii</a></span>
-            </div>
-        </div>
-
-        <!-- 오른쪽 끝에 위치하는 네비게이션 메뉴 -->
-        <nav>
+    <header class="portfolio-header">
+        <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="index.html" id="home-link">home</a></li>
-                <li><a href="works.html" id="works-link">works</a></li>
-                
+                <li><a href="index.html" id="home-link"><span class="portfolio-en" lang="en">home</span><span class="portfolio-ko" lang="ko">홈</span></a></li>
+                <li><a href="works.html" id="works-link"><span class="portfolio-en" lang="en">works</span><span class="portfolio-ko" lang="ko">작업</span></a></li>
+                <li class="portfolio-language" role="group" aria-label="Language / 언어">
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">eng</button><span aria-hidden="true">/</span><button type="button" data-language="ko" lang="ko" aria-label="한국어" aria-pressed="false">한</button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -60,18 +55,18 @@
          <!-- 설명 섹션 -->
         <div class="description-section">
             <h1>STREET ANGELS</h1>
-            <p class="no-margin">2023, Animation / Character / Goods</p>
+            <p class="no-margin"><span class="portfolio-en" lang="en">2023, Animation / Character / Goods</span><span class="portfolio-ko" lang="ko">2023년 · 애니메이션 / 캐릭터 / 굿즈</span></p>
             <div class="text-divider"></div>
-            <p>'하라주쿠','힙합','펑크','로리타' 일본 스트리트 패션 스타일을 반영한 네 개의 '로미' 캐릭터가 등장하는 애니메이션이다.</p>
-            <p>'Harajuku,' 'Hip-Hop,' 'Punk,' and 'Lolita' are four distinct characters in this animation that embody the unique styles of Japanese street fashion culture.</p>
+            <p class="portfolio-ko" lang="ko">'하라주쿠','힙합','펑크','로리타' 일본 스트리트 패션 스타일을 반영한 네 개의 '로미' 캐릭터가 등장하는 애니메이션이다.</p>
+            <p class="portfolio-en" lang="en">'Harajuku,' 'Hip-Hop,' 'Punk,' and 'Lolita' are four distinct characters in this animation that embody the unique styles of Japanese street fashion culture.</p>
         </div>
 
     </section>
 
     <!-- 하단 페이지 넘버 -->
 <div class="project-tabs">
-    <span class="tab active" data-tab="1" data-label="ANIMATION">01</span>
-    <span class="tab" data-tab="2" data-label="STICKER">02</span>
+    <span class="tab active" data-tab="1" data-label="ANIMATION" data-label-en="ANIMATION" data-label-ko="애니메이션">01</span>
+    <span class="tab" data-tab="2" data-label="STICKER" data-label-en="STICKER" data-label-ko="스티커">02</span>
    
 </div>
 

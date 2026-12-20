@@ -1,28 +1,23 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="assets/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ROMI’s OUTFIT — Yungkyung Lee</title>
+    <link rel="stylesheet" href="assets/portfolio-nav.css">
+    <script src="assets/portfolio-language.js"></script>
 </head>
 <body>
-    <header>
-        <!-- 왼쪽 끝에 위치하는 이름 탭 -->
-        <div class="contact-info">
-            <span class="name-hover">Yungkyung Lee</span>
-            <div class="hover-box">
-                <span>Yung Kyung Lee <a href="mailto:hamsterdoll@snu.ac.kr">hamsterdoll@snu.ac.kr</a></span>
-                <span>IG: <a href="https://instagram.com/yungromiii" target="_blank">@yungromiii</a></span>
-            </div>
-        </div>
-
-        <!-- 오른쪽 끝에 위치하는 네비게이션 메뉴 -->
-        <nav>
+    <header class="portfolio-header">
+        <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <nav aria-label="Main navigation">
             <ul>
-                <li><a href="index.html" id="home-link">home</a></li>
-                <li><a href="works.html" id="works-link">works</a></li>
-                
+                <li><a href="index.html" id="home-link"><span class="portfolio-en" lang="en">home</span><span class="portfolio-ko" lang="ko">홈</span></a></li>
+                <li><a href="works.html" id="works-link"><span class="portfolio-en" lang="en">works</span><span class="portfolio-ko" lang="ko">작업</span></a></li>
+                <li class="portfolio-language" role="group" aria-label="Language / 언어">
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">eng</button><span aria-hidden="true">/</span><button type="button" data-language="ko" lang="ko" aria-label="한국어" aria-pressed="false">한</button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -69,14 +64,14 @@
 
             <h1> ROMI's OUTFIT </h1>
 
-              <p class="no-margin">2024, Web / Character / Goods</p>
+              <p class="no-margin"><span class="portfolio-en" lang="en">2024, Web / Character / Goods</span><span class="portfolio-ko" lang="ko">2024년 · 웹 / 캐릭터 / 굿즈</span></p>
             <div class="text-divider"></div>
            
 
            
-            <p>로미 드로잉 시리즈를 뼈대 삼아 제작한 옷 입히기 게임 형식의 웹사이트이다. 사용자가 직접 피부색, 안구 색, 머리 스타일과 색, 다양한 옷과 악세사리와 신발 등 수백 가지의 옵션을 선택해 고유한 '아바타'를 만들 수 있다.</p>
+            <p class="portfolio-ko" lang="ko">로미 드로잉 시리즈를 뼈대 삼아 제작한 옷 입히기 게임 형식의 웹사이트이다. 사용자가 직접 피부색, 안구 색, 머리 스타일과 색, 다양한 옷과 악세사리와 신발 등 수백 가지의 옵션을 선택해 고유한 '아바타'를 만들 수 있다.</p>
 
-            <p>This is a dress-up game-style website based on the Romi drawing series. Users can create their unique 'avatar' by selecting from hundreds of options, including skin tone, eye color, hairstyle and color, various clothes, accessories, and shoes.</p>
+            <p class="portfolio-en" lang="en">This is a dress-up game-style website based on the Romi drawing series. Users can create their unique 'avatar' by selecting from hundreds of options, including skin tone, eye color, hairstyle and color, various clothes, accessories, and shoes.</p>
 
            
         </div>
@@ -85,9 +80,9 @@
 
     <!-- 하단 페이지 넘버 -->
 <div class="project-tabs">
-    <span class="tab active" data-tab="1" data-label="WEB">01</span>
-    <span class="tab" data-tab="2" data-label="GOODS">02</span>
-    <span class="tab" data-tab="3" data-label="DRAWING">03</span>
+    <span class="tab active" data-tab="1" data-label="WEB" data-label-en="WEB" data-label-ko="웹">01</span>
+    <span class="tab" data-tab="2" data-label="GOODS" data-label-en="GOODS" data-label-ko="굿즈">02</span>
+    <span class="tab" data-tab="3" data-label="DRAWING" data-label-en="DRAWING" data-label-ko="드로잉">03</span>
    
 </div>
 
