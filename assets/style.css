@@ -32,6 +32,7 @@ body {
 
 /* 헤더 스타일 */
 header {
+    background: var(--portfolio-background);
     padding: 10px 20px;
     position: fixed;
     top: 0;
