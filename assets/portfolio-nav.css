@@ -9,7 +9,7 @@ html[lang="ko"] .portfolio-en {
 }
 
 .portfolio-header .portfolio-name {
-    color: #111;
+    color: var(--portfolio-text);
     text-decoration: none;
     white-space: nowrap;
     transition: color 160ms ease;
@@ -17,7 +17,7 @@ html[lang="ko"] .portfolio-en {
 
 .portfolio-header .portfolio-name:hover,
 .portfolio-header .portfolio-name:focus-visible {
-    color: #b33e57;
+    color: var(--portfolio-accent);
 }
 
 .portfolio-language {

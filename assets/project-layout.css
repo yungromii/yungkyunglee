@@ -5,7 +5,7 @@
 }
 
 .project-page > .portfolio-header {
-    background: #f5f5f5;
+    background: var(--portfolio-background);
     padding-inline: var(--project-gutter);
 }
 

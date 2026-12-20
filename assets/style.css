@@ -1,3 +1,13 @@
+:root {
+    color-scheme: dark;
+    --portfolio-background: #000;
+    --portfolio-text: #f5f5f5;
+    --portfolio-surface: #111;
+    --portfolio-selected: #272727;
+    --portfolio-border: #656565;
+    --portfolio-accent: #ff9caf;
+}
+
 * {
     margin: 0px;
     padding: 0px;
@@ -16,7 +26,8 @@ body {
     padding: 0;
     font-size: 14px;
     line-height: 1.5;
-  background: #f5f5f5;  
+    background: var(--portfolio-background);
+    color: var(--portfolio-text);
 }
 
 /* 헤더 스타일 */
@@ -44,9 +55,9 @@ header {
     left: 10px;
     min-width: 150px;
     max-width: 200px;
-    border: 1px solid black;
+    border: 1px solid var(--portfolio-border);
    cursor: pointer;
-    background-color: #f5f5f5;
+    background-color: var(--portfolio-surface);
     padding: 10px;
     white-space: normal; /* 텍스트 줄바꿈 허용 */
     overflow-wrap: break-word; /* 긴 단어 줄바꿈 */
@@ -70,12 +81,12 @@ nav ul {
 }
 /* 네비게이션 링크 스타일 */
 nav ul li a {
-    color: black;
+    color: var(--portfolio-text);
     text-decoration: none;
     transition: color 0.3s;
 }
 nav ul li a:hover {
-    color: white;
+    color: var(--portfolio-accent);
     text-decoration: none;
     cursor: pointer;
 }
@@ -84,10 +95,10 @@ nav ul li a:hover {
 .active-link::before {
     content: "★  ";
     font-size: 0.8em;
-    color: black;
+    color: var(--portfolio-text);
 }
 .active-link {
-    color: black;
+    color: var(--portfolio-text);
     text-decoration: underline;
 }
 
@@ -137,7 +148,7 @@ text-decoration: none;
 /* 구분선 */
 .divider {
     width: 1px;
-    background-color: black;
+    background-color: var(--portfolio-border);
    
 }
 
@@ -152,22 +163,23 @@ margin: 60px 0 20px; /* 헤더와 적절한 간격 유지 */
 }
 #category-filters button {
     padding: 7px 11px;
-    border: 1px solid black;
+    border: 1px solid var(--portfolio-border);
     border-radius: 12px;
+    background: var(--portfolio-surface);
     font-family: J;
     font-size: 14px;
     transition: background-color 0.3s;
     text-decoration: none;
-    color: black;
+    color: var(--portfolio-text);
 }
 #category-filters button:hover {
    
-    background: white !important;
+    background: var(--portfolio-selected) !important;
     cursor: pointer !important;
 }
 #category-filters button.active {
-    background-color: white;
-    color: black;
+    background-color: var(--portfolio-selected);
+    color: var(--portfolio-text);
 }
 
 @keyframes gradientMove {
@@ -247,12 +259,12 @@ margin: 60px 0 20px; /* 헤더와 적절한 간격 유지 */
 
     a {
         text-decoration: none;
-        color: black;
+        color: var(--portfolio-text);
     }
 
     a:hover {
         text-decoration: underline; 
-        color: black;
+        color: var(--portfolio-text);
         text-underline-offset: 3px;
         cursor: pointer;
     }
@@ -265,7 +277,7 @@ h1{margin-bottom: 0.2em; font-size:21px;}
   width: calc(100% - 200px);
   max-width: 300px;
   height: 1px;
- background-color: black;
+ background-color: var(--portfolio-border);
   margin: 20px 0;  /* 위아래 간격 */
 }
 
@@ -300,9 +312,9 @@ h1{margin-bottom: 0.2em; font-size:21px;}
 .work-item {
     margin: 0 10px;
     padding: 20px;
-    border: 1px solid black;
+    border: 1px solid var(--portfolio-border);
     text-align: center;
-    background: white;
+    background: var(--portfolio-surface);
     border-radius: 10px;
     font-size: 12px; 
 }
