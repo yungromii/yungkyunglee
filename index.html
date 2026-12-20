@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yungkyung Lee</title>
     <link rel="stylesheet" type="text/css" href="assets/style.css">
+    <link rel="stylesheet" href="assets/landing-gallery.css">
 </head>
 <body>
     <header>
@@ -21,7 +22,7 @@
     <!-- 오른쪽 끝에 위치하는 네비게이션 메뉴 -->
     <nav>
         <ul>
-            <li><a href="index.html" id="home-link">home</a></li>
+            <li><a href="index.html" id="home-link" class="active-link" aria-current="page">gallery</a></li>
             <li><a href="works.html" id="works-link">works</a></li>
             
         </ul>
@@ -29,14 +30,87 @@
 
     </header>
 
-    <section id="home">
-        <div class="slideshow-container">
-            <!-- 슬라이드 쇼 항목이 자바스크립트로 여기에 추가될 예정 -->
+    <main class="landing-gallery" aria-label="Portfolio gallery">
+        <div class="gallery-row">
+            <a class="gallery-work" href="type-romi.html" style="--span: 5" aria-label="Type ROMI">
+                <img src="assets/img/type-romi/1.jpg" alt="" decoding="async">
+                <span>Type ROMI</span>
+            </a>
+            <a class="gallery-work" href="romi-night.html" style="--span: 7" aria-label="Romi Night">
+                <img src="assets/img/romi-night/1.jpg" alt="" decoding="async">
+                <span>Romi Night</span>
+            </a>
         </div>
-    </section>
 
-    
+        <div class="gallery-row">
+            <a class="gallery-work" href="gaze.html" style="--span: 7" aria-label="Gaze">
+                <img src="assets/gif/Gaze.gif" alt="" loading="lazy" decoding="async">
+                <span>Gaze</span>
+            </a>
+            <a class="gallery-work" href="cine-theatre.html" style="--span: 4" aria-label="씨네 테아트르">
+                <img src="assets/cine-theatre/thumb.webp" alt="" loading="lazy" decoding="async">
+                <span>씨네 테아트르</span>
+            </a>
+        </div>
 
-    <script type="text/javascript" src="assets/init.js?v=20261220-gaze"></script>
+        <div class="gallery-row">
+            <a class="gallery-work" href="meme-universe-mixer.html" style="--span: 6" aria-label="Meme Universe-Mixer">
+                <img src="assets/meme/cover.svg" alt="" loading="lazy" decoding="async">
+                <span>Meme Universe-Mixer</span>
+            </a>
+            <a class="gallery-work" href="romis-outfit.html" style="--span: 4" aria-label="ROMI's OUTFIT">
+                <img src="assets/gif/romis-outfit.gif" alt="" loading="lazy" decoding="async">
+                <span>ROMI's OUTFIT</span>
+            </a>
+        </div>
+
+        <div class="gallery-row">
+            <a class="gallery-work" href="romi-world.html" style="--span: 5" aria-label="ROMI WORLD">
+                <img src="assets/img/outfit/Rp.jpg" alt="" loading="lazy" decoding="async">
+                <span>ROMI WORLD</span>
+            </a>
+            <a class="gallery-work" href="sewingworks.html" style="--span: 3" aria-label="Sewing Works">
+                <img src="assets/img/thb/emb.jpg" alt="" loading="lazy" decoding="async">
+                <span>Sewing Works</span>
+            </a>
+            <a class="gallery-work" href="nodeulsum.html" style="--span: 4" aria-label="Nodeul Island">
+                <img src="assets/img/thb/nds.jpg" alt="" loading="lazy" decoding="async">
+                <span>Nodeul Island</span>
+            </a>
+        </div>
+
+        <div class="gallery-row">
+            <a class="gallery-work" href="terayama.html" style="--span: 4" aria-label="Terayama Shuji 展">
+                <img src="assets/img/thb/terayama.jpg" alt="" loading="lazy" decoding="async">
+                <span>Terayama Shuji 展</span>
+            </a>
+            <a class="gallery-work" href="street-angels.html" style="--span: 7" aria-label="STREET ANGELS">
+                <img src="assets/gif/street-angels.gif" alt="" loading="lazy" decoding="async">
+                <span>STREET ANGELS</span>
+            </a>
+        </div>
+
+        <div class="gallery-row">
+            <a class="gallery-work" href="romi-drawing.html" style="--span: 3" aria-label="Drawing Series / ROMI">
+                <img src="assets/img/thb/t.11.jpg" alt="" loading="lazy" decoding="async">
+                <span>Drawing Series / ROMI</span>
+            </a>
+            <a class="gallery-work" href="stalker-romi.html" style="--span: 5" aria-label="STALKER">
+                <img src="assets/gif/Cc.gif" alt="" loading="lazy" decoding="async">
+                <span>STALKER</span>
+            </a>
+            <a class="gallery-work" href="erotic-garden.html" style="--span: 4" aria-label="EROTIC GARDEN">
+                <img src="assets/gif/Ero.gif" alt="" loading="lazy" decoding="async">
+                <span>EROTIC GARDEN</span>
+            </a>
+        </div>
+
+        <div class="gallery-row">
+            <a class="gallery-work" href="10-1.html" style="--span: 7" aria-label="10월 1일 : 국군의 날">
+                <img src="assets/gif/10.1.gif" alt="" loading="lazy" decoding="async">
+                <span>10월 1일 : 국군의 날</span>
+            </a>
+        </div>
+    </main>
 </body>
 </html>
