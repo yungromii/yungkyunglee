@@ -37,6 +37,24 @@
                autoplay muted loop playsinline controls preload="auto" aria-label="Gaze 전시 영상">
             <a href="assets/vid/gaze.mp4">Gaze 영상 보기</a>
         </video>
+        <script>
+            const film = document.querySelector('main video');
+            function startFilm() {
+                if (document.hidden || !film.paused) return;
+                film.muted = true;
+                film.play().catch(() => {
+                    // Keep native controls available if autoplay is blocked.
+                    film.controls = true;
+                });
+            }
+            film.addEventListener('playing', () => {
+                document.removeEventListener('visibilitychange', startFilm);
+                film.removeEventListener('canplay', startFilm);
+            }, { once: true });
+            document.addEventListener('visibilitychange', startFilm);
+            film.addEventListener('canplay', startFilm);
+            startFilm();
+        </script>
     </main>
 
     <script src="assets/init.js"></script>
