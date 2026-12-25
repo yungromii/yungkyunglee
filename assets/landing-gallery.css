@@ -47,6 +47,16 @@
     row-gap: clamp(38px, 7vw, 104px);
 }
 
+.works-gallery .gallery-work {
+    grid-column: span 6;
+    text-align: left;
+}
+
+.works-gallery .gallery-work img,
+.works-gallery .gallery-work video {
+    object-position: left center;
+}
+
 .works-gallery #category-filters {
     display: flex;
     flex-wrap: wrap;
@@ -90,7 +100,7 @@
         width: min(100%, calc(42% + var(--span) * 8%));
     }
 
-    .gallery-work:nth-child(even) {
+    .landing-gallery:not(.works-gallery) .gallery-work:nth-child(even) {
         align-self: flex-end;
     }
 }
