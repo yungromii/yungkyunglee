@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="assets/portfolio-nav.css?v=header-baseline">
     <script src="assets/portfolio-language.js"></script>
     <script src="assets/portfolio-back.js" defer></script>
-    <link rel="stylesheet" href="assets/project-layout.css?v=header-font-scope">
+    <link rel="stylesheet" href="assets/project-layout.css?v=desktop-column">
     <link rel="stylesheet" href="assets/portfolio-arrangement.css?v=type-romi-devices">
     <style>
         .days-book {
@@ -25,16 +25,14 @@
             margin-block: clamp(54px, 7vw, 130px);
         }
         .days-book a, .days-book img { display: block; width: 100%; height: auto; }
-        .days-book .cover, .days-book .last-spread {
+        .days-book .cover { justify-self: center; width: 50%; }
+        .days-book .cover:last-child {
             grid-column: 1 / -1;
-            justify-self: center;
             width: calc((100% - var(--column-gap)) / 4);
         }
-        .days-book .last-spread { width: calc((100% - var(--column-gap)) / 2); }
         @media (max-width: 700px) {
             .days-book { grid-template-columns: 1fr; row-gap: 54px; margin-block: 42px; }
-            .days-book .cover { width: 50%; }
-            .days-book .last-spread { width: 100%; }
+            .days-book .cover:last-child { width: 50%; }
         }
     </style>
 </head>
@@ -75,7 +73,7 @@
             <a href="assets/days-of-seoul/m-13.webp"><img src="assets/days-of-seoul/m-13.webp" width="2400" height="850" alt="Days of Seoul 23–24쪽" loading="lazy" decoding="async"></a>
             <a href="assets/days-of-seoul/m-14.webp"><img src="assets/days-of-seoul/m-14.webp" width="2400" height="850" alt="Days of Seoul 25–26쪽" loading="lazy" decoding="async"></a>
             <a href="assets/days-of-seoul/m-15.webp"><img src="assets/days-of-seoul/m-15.webp" width="2400" height="850" alt="Days of Seoul 27–28쪽" loading="lazy" decoding="async"></a>
-            <a class="last-spread" href="assets/days-of-seoul/m-16.webp"><img src="assets/days-of-seoul/m-16.webp" width="2400" height="850" alt="Days of Seoul 29–30쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-16.webp"><img src="assets/days-of-seoul/m-16.webp" width="2400" height="850" alt="Days of Seoul 29–30쪽" loading="lazy" decoding="async"></a>
             <a class="cover" href="assets/days-of-seoul/m-17.webp"><img src="assets/days-of-seoul/m-17.webp" width="1200" height="850" alt="Days of Seoul 뒷표지" loading="lazy" decoding="async"></a>
         </div>
     </main>

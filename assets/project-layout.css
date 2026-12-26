@@ -246,3 +246,14 @@
         gap: 8px;
     }
 }
+
+/* Limit media to a centered desktop column while keeping the intro aligned with the header. */
+@media (min-width: 1340px) {
+    .project-page .project-layout:not(.portfolio-about),
+    .project-page #project-container.project-layout {
+        padding-inline: calc(50% - 650px);
+    }
+    .project-page .project-layout:not(.portfolio-about) > .project-intro {
+        margin-inline: calc(var(--project-gutter) + 650px - 50vw);
+    }
+}
