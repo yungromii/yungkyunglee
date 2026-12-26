@@ -123,9 +123,36 @@
     max-height: none;
 }
 
-.project-layout .cine-sheets {
-    margin-top: 0;
-    gap: var(--media-gap);
+.festival-gallery {
+    display: grid;
+    gap: clamp(20px, 3vw, 40px);
+}
+
+.festival-main-poster {
+    display: block;
+    width: calc((100% - var(--media-gap)) * 1.6 / 3.45);
+    margin-inline: auto;
+}
+
+.festival-programme-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(12px, 2vw, 24px);
+    width: min(100%, 1040px);
+    margin-inline: auto;
+}
+
+.festival-main-poster img,
+.festival-programme-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 680px) {
+    .festival-main-poster {
+        width: 80%;
+    }
 }
 
 .project-layout.meme section + section {

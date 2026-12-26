@@ -9,29 +9,19 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
     <meta name="description" content="씨네꼼 2026 봄 이란 뉴웨이브 영화제 모제 노우의 포스터와 프로그램북 디자인.">
-    <link rel="stylesheet" href="assets/moje-now/project.css?v=individual-book-spreads">
+    <link rel="stylesheet" href="assets/moje-now/project.css?v=festival-posters">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/portfolio-nav.css?v=header-baseline">
     <script src="assets/portfolio-language.js"></script>
-    <link rel="stylesheet" href="assets/project-layout.css?v=header-font-scope">
+    <script src="assets/portfolio-back.js" defer></script>
+    <link rel="stylesheet" href="assets/project-layout.css?v=festival-posters">
     <link rel="stylesheet" href="assets/portfolio-arrangement.css">
-    <style>
-        .project-layout .moje-feature {
-            display: block;
-            width: calc((100% - var(--media-gap)) * 1.6 / 3.45);
-            margin-inline: auto;
-        }
-        .moje-feature > a, .moje-feature img { display: block; width: 100%; height: auto; }
-        @media (max-width: 680px) {
-            .project-layout .moje-feature { width: 80%; }
-        }
-    </style>
 </head>
 <body class="project-page moje-page">
     <header class="portfolio-header">
-        <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <a class="portfolio-name" href="works.html" data-portfolio-back aria-label="Back / 뒤로 가기">←</a>
         <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html" id="home-link">GALLERY</a></li>
@@ -54,16 +44,11 @@
             </div>
         </div>
 
-        <div class="moje-gallery" role="group" aria-label="모제 노우 포스터와 프로그램북">
-            <div class="moje-feature">
-                <a href="assets/moje-now/moje-poster.webp">
-                    <img src="assets/moje-now/moje-poster.webp" width="1652" height="2337" alt="모제 노우 영화제 포스터" fetchpriority="high" decoding="async">
-                </a>
-            </div>
-            <a class="moje-programme-overview" href="assets/moje-now/moje-programme.webp">
-                <img src="assets/moje-now/moje-programme.webp" width="2980" height="1548" alt="이란 뉴웨이브 상영작 5편의 개별 포스터와 뒷면 소개글" loading="lazy" decoding="async">
+        <div class="moje-gallery festival-gallery" role="group" aria-label="모제 노우 포스터와 프로그램북">
+            <a class="festival-main-poster" href="assets/moje-now/moje-poster.webp">
+                <img src="assets/moje-now/moje-poster.webp" width="1652" height="2337" alt="모제 노우 영화제 포스터" fetchpriority="high" decoding="async">
             </a>
-            <div class="moje-programme-grid">
+            <div class="festival-programme-grid">
                 <a href="assets/moje-now/programme-1-poster.webp"><img src="assets/moje-now/programme-1-poster.webp" width="563" height="750" alt="소 프로그램 포스터" loading="lazy" decoding="async"></a>
                 <a href="assets/moje-now/programme-1-notes.webp"><img src="assets/moje-now/programme-1-notes.webp" width="563" height="750" alt="소 작품 소개" loading="lazy" decoding="async"></a>
                 <a href="assets/moje-now/programme-2-poster.webp"><img src="assets/moje-now/programme-2-poster.webp" width="563" height="750" alt="그저 사고였을 뿐 프로그램 포스터" loading="lazy" decoding="async"></a>
