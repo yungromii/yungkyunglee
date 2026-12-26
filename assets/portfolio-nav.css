@@ -90,8 +90,8 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 }
 
 body, body button, body input, body select, body textarea {
-    font-family: "Onul Samhwa", "omnes-narrow-thin", ui-monospace, Menlo, monospace;
-    font-weight: 200;
+    font-family: "Onul Samhwa", "ibm-plex-mono", ui-monospace, Menlo, monospace;
+    font-weight: 100;
     font-synthesis: none;
 }
 
