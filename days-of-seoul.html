@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="assets/style.css?v=header-flow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Days of Seoul — Yungkyung Lee</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/thb/icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300;400&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/portfolio-nav.css?v=header-baseline">
+    <script src="assets/portfolio-language.js"></script>
+    <script src="assets/portfolio-back.js" defer></script>
+    <link rel="stylesheet" href="assets/project-layout.css?v=header-font-scope">
+    <link rel="stylesheet" href="assets/portfolio-arrangement.css?v=type-romi-devices">
+    <style>
+        .days-book {
+            --column-gap: clamp(16px, 3vw, 56px);
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: clamp(72px, 8vw, 150px) var(--column-gap);
+            margin-block: clamp(54px, 7vw, 130px);
+        }
+        .days-book a, .days-book img { display: block; width: 100%; height: auto; }
+        .days-book .cover, .days-book .last-spread {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: calc((100% - var(--column-gap)) / 4);
+        }
+        .days-book .last-spread { width: calc((100% - var(--column-gap)) / 2); }
+        @media (max-width: 700px) {
+            .days-book { grid-template-columns: 1fr; row-gap: 54px; margin-block: 42px; }
+            .days-book .cover { width: 50%; }
+            .days-book .last-spread { width: 100%; }
+        }
+    </style>
+</head>
+<body class="project-page">
+    <header class="portfolio-header">
+        <a class="portfolio-name" href="works.html" data-portfolio-back aria-label="Back / 뒤로 가기">←</a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" id="home-link">GALLERY</a></li>
+                <li><a href="works.html" id="works-link">WORKS</a></li>
+                <li class="portfolio-language" role="group" aria-label="Language / 언어">
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">eng</button><span aria-hidden="true">/</span><button type="button" data-language="ko" lang="ko" aria-label="한국어" aria-pressed="false">한</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="project-layout portfolio-series">
+        <div class="project-intro">
+            <div class="project-heading">
+                <h1>Days of Seoul</h1>
+                <p><span class="portfolio-en" lang="en">2025, Photography·Book</span><span class="portfolio-ko" lang="ko">2025년 · 사진·책</span></p>
+            </div>
+        </div>
+        <div class="days-book">
+            <a class="cover" href="assets/days-of-seoul/m-01.webp"><img src="assets/days-of-seoul/m-01.webp" width="1200" height="850" alt="Days of Seoul 앞표지" fetchpriority="high" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-02.webp"><img src="assets/days-of-seoul/m-02.webp" width="2400" height="850" alt="Days of Seoul 1–2쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-03.webp"><img src="assets/days-of-seoul/m-03.webp" width="2400" height="850" alt="Days of Seoul 3–4쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-04.webp"><img src="assets/days-of-seoul/m-04.webp" width="2400" height="850" alt="Days of Seoul 5–6쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-05.webp"><img src="assets/days-of-seoul/m-05.webp" width="2400" height="850" alt="Days of Seoul 7–8쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-06.webp"><img src="assets/days-of-seoul/m-06.webp" width="2400" height="850" alt="Days of Seoul 9–10쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-07.webp"><img src="assets/days-of-seoul/m-07.webp" width="2400" height="850" alt="Days of Seoul 11–12쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-08.webp"><img src="assets/days-of-seoul/m-08.webp" width="2400" height="850" alt="Days of Seoul 13–14쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-09.webp"><img src="assets/days-of-seoul/m-09.webp" width="2400" height="850" alt="Days of Seoul 15–16쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-10.webp"><img src="assets/days-of-seoul/m-10.webp" width="2400" height="850" alt="Days of Seoul 17–18쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-11.webp"><img src="assets/days-of-seoul/m-11.webp" width="2400" height="850" alt="Days of Seoul 19–20쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-12.webp"><img src="assets/days-of-seoul/m-12.webp" width="2400" height="850" alt="Days of Seoul 21–22쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-13.webp"><img src="assets/days-of-seoul/m-13.webp" width="2400" height="850" alt="Days of Seoul 23–24쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-14.webp"><img src="assets/days-of-seoul/m-14.webp" width="2400" height="850" alt="Days of Seoul 25–26쪽" loading="lazy" decoding="async"></a>
+            <a href="assets/days-of-seoul/m-15.webp"><img src="assets/days-of-seoul/m-15.webp" width="2400" height="850" alt="Days of Seoul 27–28쪽" loading="lazy" decoding="async"></a>
+            <a class="last-spread" href="assets/days-of-seoul/m-16.webp"><img src="assets/days-of-seoul/m-16.webp" width="2400" height="850" alt="Days of Seoul 29–30쪽" loading="lazy" decoding="async"></a>
+            <a class="cover" href="assets/days-of-seoul/m-17.webp"><img src="assets/days-of-seoul/m-17.webp" width="1200" height="850" alt="Days of Seoul 뒷표지" loading="lazy" decoding="async"></a>
+        </div>
+    </main>
+    <script src="assets/init.js"></script>
+</body>
+</html>
