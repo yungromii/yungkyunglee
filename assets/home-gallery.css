@@ -36,3 +36,7 @@
     object-fit: contain;
     object-position: center;
 }
+
+.home-object--card {
+    --paper-width: 106px;
+}

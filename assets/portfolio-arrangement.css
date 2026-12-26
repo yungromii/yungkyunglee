@@ -321,7 +321,9 @@
 .type-book-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--media-gap);
+    width: min(84%, 1040px);
+    margin: clamp(28px, 5vw, 78px) auto 0;
+    gap: clamp(24px, 5vw, 70px) clamp(24px, 4vw, 60px);
 }
 .type-book-grid a, .type-book-grid img {
     display: block;
@@ -329,7 +331,10 @@
     height: auto;
 }
 @media (max-width: 700px) {
-    .type-book-grid { grid-template-columns: minmax(0, 1fr); }
+    .type-book-grid {
+        grid-template-columns: minmax(0, 1fr);
+        width: 88%;
+    }
 }
 
 .project-layout .night-pair {
@@ -339,6 +344,28 @@
     gap: var(--media-gap);
     margin-bottom: var(--media-gap);
 }
+.project-layout .night-small-goods {
+    display: grid;
+    justify-items: center;
+    width: 100%;
+    gap: clamp(18px, 3vw, 42px);
+    margin-block: clamp(24px, 5vw, 68px);
+}
+
+.night-small-goods a {
+    width: min(36%, 190px);
+}
+
+.night-small-goods a:last-child {
+    width: min(72%, 380px);
+}
+
+.night-small-goods img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .project-layout .night-print {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;

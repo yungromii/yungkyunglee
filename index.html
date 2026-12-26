@@ -13,7 +13,7 @@
     <script src="assets/portfolio-language.js"></script>
     <link rel="stylesheet" href="assets/portfolio-arrangement.css">
     <link rel="stylesheet" href="assets/works-previews.css?v=open-gallery">
-    <link rel="stylesheet" href="assets/home-gallery.css?v=book-height">
+    <link rel="stylesheet" href="assets/home-gallery.css?v=romi-card">
     <script src="assets/works-previews.js?v=sewing-hq" defer></script>
 </head>
 <body>
@@ -36,6 +36,9 @@
         </a>
         <a class="home-object home-object--portrait work-item" href="romi-night.html">
             <img src="assets/home/night-first.png" data-animation="assets/home/night-posters.gif" width="480" height="677" alt="Romi Night 포스터 4종" loading="lazy" decoding="async">
+        </a>
+        <a class="home-object home-object--card work-item" href="romi-night.html">
+            <img src="assets/home/romi-night-card-front.webp" data-animation="assets/home/romi-night-card-back.webp" width="262" height="480" alt="ROMI NIGHT 캐릭터 명함" loading="lazy" decoding="async">
         </a>
         <a class="home-object home-object--spread type-book work-item" href="type-romi.html">
             <img src="assets/home/type-cover.webp" alt="Type ROMI 책 앞표지" data-animation="assets/home/type-inside.gif" style="aspect-ratio: 510 / 427; object-fit: contain; object-position: center" loading="lazy" decoding="async">
@@ -86,17 +89,20 @@
         return items;
     }
 
-    // Pack pairs first so no project crosses a row boundary.
+    // Keep each project's objects together where the row has room.
     const columns = getComputedStyle(gallery).gridTemplateColumns.split(" ").length;
     const rows = [];
     const projects = shuffle([...groups.values()]).sort((a, b) => b.length - a.length);
     for (const group of projects) {
-        let row = rows.find(r => r.flat().length + group.length <= columns);
-        if (!row) {
-            row = [];
-            rows.push(row);
+        for (let start = 0; start < group.length; start += columns) {
+            const items = group.slice(start, start + columns);
+            let row = rows.find(r => r.flat().length + items.length <= columns);
+            if (!row) {
+                row = [];
+                rows.push(row);
+            }
+            row.push(items);
         }
-        row.push(group);
     }
     for (const row of shuffle(rows)) {
         for (const group of shuffle(row)) gallery.append(...group);
