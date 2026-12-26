@@ -46,6 +46,7 @@
 }
 
 .project-layout:not(.portfolio-about) .project-heading > h1 {
+    font-size: 1.15em;
     font-weight: 400;
 }
 
