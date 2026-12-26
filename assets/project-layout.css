@@ -25,7 +25,7 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     gap: clamp(16px, 2.5vw, 36px);
     align-items: start;
-    margin-bottom: clamp(16px, 2vw, 28px);
+    margin-bottom: clamp(32px, 4vw, 56px);
 }
 
 .project-layout .project-intro h1,

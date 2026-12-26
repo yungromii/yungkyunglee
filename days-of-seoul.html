@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="assets/portfolio-nav.css?v=header-baseline">
     <script src="assets/portfolio-language.js"></script>
     <script src="assets/portfolio-back.js" defer></script>
-    <link rel="stylesheet" href="assets/project-layout.css?v=desktop-column">
+    <link rel="stylesheet" href="assets/project-layout.css?v=intro-gap-2">
     <link rel="stylesheet" href="assets/portfolio-arrangement.css?v=type-romi-devices">
     <style>
         .days-book {
@@ -22,7 +22,7 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: clamp(72px, 8vw, 150px) var(--column-gap);
-            margin-block: clamp(54px, 7vw, 130px);
+            margin-block: clamp(108px, 14vw, 260px) clamp(54px, 7vw, 130px);
         }
         .days-book a, .days-book img { display: block; width: 100%; height: auto; }
         .days-book .cover { justify-self: center; width: 50%; }
@@ -31,7 +31,7 @@
             width: calc((100% - var(--column-gap)) / 4);
         }
         @media (max-width: 700px) {
-            .days-book { grid-template-columns: 1fr; row-gap: 54px; margin-block: 42px; }
+            .days-book { grid-template-columns: 1fr; row-gap: 54px; margin-block: 84px 42px; }
             .days-book .cover:last-child { width: 50%; }
         }
     </style>
