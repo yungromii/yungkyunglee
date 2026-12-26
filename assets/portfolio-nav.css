@@ -85,10 +85,12 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
     font-style: normal;
     font-weight: 400;
     font-display: swap;
+    /* Keep Hangul in Samhwa even in mixed Korean and English text. */
+    unicode-range: U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7AF, U+D7B0-D7FF, U+FFA0-FFDC;
 }
 
 body, body button, body input, body select, body textarea {
-    font-family: "Onul Samhwa", Arial, sans-serif;
+    font-family: "Onul Samhwa", ui-monospace, Menlo, monospace;
 }
 
 .portfolio-header .portfolio-name,
