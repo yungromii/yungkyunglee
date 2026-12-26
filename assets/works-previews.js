@@ -1,8 +1,56 @@
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
-const sewingFrameCount = 46;
+const sewingFrames = ["1.1","1.2","vertical/1.3","vertical/1.4","3.1","3.2","vertical/3.3","vertical/3.4","4.1","4.2","vertical/4.3","vertical/4.4","6.1","6.2","vertical/6.3","vertical/6.4","7.1","7.2","vertical/7.3","vertical/7.4","13.1","13.2","vertical/13.3","vertical/13.4","2","5.1","5.2","5.3","8.1","8.2","8.3","9.1","9.2","9.3","10.1","10.2","10.3","10.4","vertical/11.1","vertical/11.3","11.2","11.4","12.1","12.2","12.3","12.4"].map(name => "assets/img/emb/" + name + ".webp");
 
-document.querySelectorAll("#works img[data-animation], #works img[data-preview-video]").forEach(thumbnail => {
+function sewingPreview(thumbnail) {
+    let timer;
+    let active = false;
+    let generation = 0;
+    let start;
+    const queue = [];
+
+    function pick() {
+        start = Math.floor(Math.random() * sewingFrames.length);
+        thumbnail.src = sewingFrames[start];
+    }
+
+    function toggle(play) {
+        if (active === play) return;
+        active = play;
+        const current = ++generation;
+        clearTimeout(timer);
+        queue.length = 0;
+        if (!play) {
+            thumbnail.src = sewingFrames[start];
+            return;
+        }
+        let next = start;
+        function preload() {
+            next = (next + 1) % sewingFrames.length;
+            const image = new Image();
+            image.src = sewingFrames[next];
+            const ready = image.decode ? image.decode().catch(() => null) : Promise.resolve();
+            queue.push({ image, ready });
+        }
+
+        async function advance() {
+            const { image, ready } = queue.shift();
+            await ready;
+            if (generation !== current) return;
+            if (image.naturalWidth) thumbnail.src = image.src;
+            preload();
+            timer = setTimeout(advance, 100);
+        }
+
+        // Keep a small buffer rather than downloading the whole archive on load.
+        for (let i = 0; i < 4; i++) preload();
+        advance();
+    }
+    pick();
+    return { pick, toggle };
+}
+
+document.querySelectorAll("#works img[data-sewing-preview], #works img[data-animation], #works img[data-preview-video]").forEach(thumbnail => {
     const card = thumbnail.closest(".work-item");
     let still = thumbnail.getAttribute("src");
     let pointerOver = false;
@@ -11,20 +59,14 @@ document.querySelectorAll("#works img[data-animation], #works img[data-preview-v
     let video;
     let clip, clipURL;
 
-    if (thumbnail.hasAttribute("data-sewing-preview")) {
-        function pickFrame() {
-            const frame = String(Math.floor(Math.random() * sewingFrameCount)).padStart(2, "0");
-            still = `assets/sewing-stills/swf-${frame}.webp`;
-            thumbnail.src = still;
-        }
-
-        pickFrame();
+    const sewing = thumbnail.hasAttribute("data-sewing-preview") ? sewingPreview(thumbnail) : null;
+    if (sewing) {
         window.addEventListener("pageshow", event => {
             if (!event.persisted) return;
             pointerOver = false;
             keyboardFocused = false;
-            pickFrame();
             updatePreview();
+            sewing.pick();
         });
     }
 
@@ -32,6 +74,11 @@ document.querySelectorAll("#works img[data-animation], #works img[data-preview-v
         const currentRequest = ++request;
         const previewing = (pointerOver || keyboardFocused) && !reducedMotion.matches;
         card.classList.toggle("is-previewing", previewing);
+
+        if (sewing) {
+            sewing.toggle(previewing);
+            return;
+        }
 
         if (thumbnail.dataset.previewVideo) {
             if (!previewing) {
