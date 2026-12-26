@@ -23,6 +23,7 @@ document.querySelectorAll("#works img[data-animation], #works img[data-preview-v
     let keyboardFocused = false;
     let request = 0;
     let video;
+    let clip, clipURL;
 
     if (thumbnail.hasAttribute("data-sewing-preview")) {
         function pickFrame() {
@@ -73,10 +74,25 @@ document.querySelectorAll("#works img[data-animation], #works img[data-preview-v
         }
 
         if (!previewing) {
+            if (clipURL) URL.revokeObjectURL(clipURL);
+            clipURL = null;
             thumbnail.setAttribute("src", still);
             return;
         }
 
+        if (thumbnail.hasAttribute("data-once")) {
+            if (clipURL) return;
+            clip ??= fetch(thumbnail.dataset.animation).then(response => {
+                if (!response.ok) throw new Error("Preview unavailable");
+                return response.blob();
+            });
+            clip.then(blob => {
+                if (currentRequest !== request) return;
+                clipURL = URL.createObjectURL(blob);
+                thumbnail.src = clipURL;
+            }).catch(() => { clip = null; });
+            return;
+        }
         const animation = new Image();
         animation.onload = () => {
             if (currentRequest === request) {
