@@ -1,4 +1,5 @@
 #works.home-objects {
+    padding-top: clamp(16px, 2.5vw, 36px);
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
@@ -23,4 +24,15 @@
         transform: translateY(-4px) scale(1.09);
         z-index: 1;
     }
+}
+
+/* Match the visible 673px of the 480px-wide poster, excluding transparent edges. */
+#works.home-objects .type-book {
+    --paper-width: 282px;
+    container-type: inline-size;
+}
+#works.home-objects .type-book img {
+    height: min(235.55px, 140.208333cqw);
+    object-fit: contain;
+    object-position: center;
 }
