@@ -330,3 +330,27 @@
 @media (max-width: 700px) {
     .type-book-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+.project-layout .night-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: var(--media-gap);
+    margin-bottom: var(--media-gap);
+}
+.project-layout .night-print {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+}
+.night-pair a, .night-pair img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.project-layout .outfit-media > .sticker:not(.outfit-package) img {
+    width: 70%;
+    margin-inline: auto;
+}
+@media (max-width: 700px) {
+    .project-layout .night-pair { grid-template-columns: minmax(0, 1fr); }
+    .project-layout .night-print a:first-child { width: 64%; justify-self: center; }
+}
