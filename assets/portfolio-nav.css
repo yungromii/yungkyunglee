@@ -112,9 +112,14 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 }
 
 body, body button, body input, body select, body textarea {
-    font-family: "Onul Samhwa", "Uncut Sans", Arial, sans-serif;
+    /* Uncut Sans covers Latin text, numbers and punctuation. */
+    font-family: "Uncut Sans", "Gothic A1", "Onul Samhwa", Arial, sans-serif;
     font-weight: 300;
     font-synthesis: none;
+}
+
+.portfolio-header {
+    font-family: "Onul Samhwa", "Uncut Sans", Arial, sans-serif;
 }
 
 .portfolio-header .portfolio-name,
