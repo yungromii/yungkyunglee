@@ -2,10 +2,6 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.home-objects .home-object:nth-child(n+7) {
-    display: none;
-}
-
 .home-objects .home-object video {
     position: absolute;
     inset: 0;
