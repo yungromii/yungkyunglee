@@ -90,13 +90,16 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 }
 
 body, body button, body input, body select, body textarea {
-    font-family: "Onul Samhwa", ui-monospace, Menlo, monospace;
+    font-family: "Onul Samhwa", "omnes-narrow-thin", ui-monospace, Menlo, monospace;
+    font-weight: 200;
+    font-synthesis: none;
 }
 
 .portfolio-header .portfolio-name,
 .portfolio-header #home-link,
 .portfolio-header #works-link {
     font-family: J;
+    font-weight: 400;
 }
 
 #works.home-objects .home-object[href="romis-outfit.html"] img {
