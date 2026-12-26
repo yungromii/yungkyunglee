@@ -310,3 +310,23 @@
     height: clamp(190px, 33vw, 460px);
     object-fit: contain;
 }
+
+#works .screen-work.fill-thumbnail > img,
+#works .fill-thumbnail .work-video-preview > img,
+#works .fill-thumbnail .work-video-preview > video {
+    object-fit: cover;
+    object-position: center;
+}
+.type-book-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--media-gap);
+}
+.type-book-grid a, .type-book-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+@media (max-width: 700px) {
+    .type-book-grid { grid-template-columns: minmax(0, 1fr); }
+}
