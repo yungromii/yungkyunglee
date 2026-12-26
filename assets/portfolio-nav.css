@@ -80,6 +80,14 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 }
 
 @font-face {
+    font-family: "Uncut Sans";
+    src: url("fonts/uncut-sans/UncutSans-Light.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
     font-family: "Onul Samhwa";
     src: url("onul-samhwa.woff") format("woff");
     font-style: normal;
@@ -90,7 +98,7 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 }
 
 body, body button, body input, body select, body textarea {
-    font-family: "Onul Samhwa", "ibm-plex-mono", ui-monospace, Menlo, monospace;
+    font-family: "Onul Samhwa", "Uncut Sans", Arial, sans-serif;
     font-weight: 300;
     font-synthesis: none;
 }
