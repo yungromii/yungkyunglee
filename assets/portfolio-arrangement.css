@@ -363,3 +363,49 @@
     .project-layout .night-print > a { width: 100%; }
     .project-layout .night-print > a:first-child { width: 64%; }
 }
+
+.outfit-page #project-container.project-layout {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+}
+
+.outfit-page #project-container > .media-section[hidden] {
+    display: none;
+}
+
+.outfit-footer {
+    position: fixed;
+    inset-inline: 0;
+    bottom: max(20px, env(safe-area-inset-bottom));
+    z-index: 200;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.outfit-tabs {
+    display: flex;
+    gap: 8px;
+    pointer-events: auto;
+}
+
+.outfit-tabs button {
+    min-width: 76px;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 0;
+    background: #fff;
+    color: #000;
+    font: inherit;
+    cursor: pointer;
+}
+
+.outfit-tabs button[aria-selected="true"] {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.outfit-tabs button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}

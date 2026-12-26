@@ -90,19 +90,6 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 }
 
 @font-face {
-    font-family: "Uncut Sans Header";
-    src: url("fonts/uncut-sans/UncutSans-Light.woff2") format("woff2");
-    font-style: normal;
-    font-weight: 300;
-    font-display: swap;
-}
-
-.portfolio-header .portfolio-language,
-.portfolio-header .portfolio-language button {
-    font-family: "Onul Samhwa", "Uncut Sans Header", Arial, sans-serif;
-}
-
-@font-face {
     font-family: "Onul Samhwa";
     src: url("onul-samhwa.woff") format("woff");
     font-style: normal;
@@ -125,7 +112,8 @@ body, body button, body input, body select, body textarea {
 
 .portfolio-header .portfolio-name,
 .portfolio-header #home-link,
-.portfolio-header #works-link {
+.portfolio-header #works-link,
+.portfolio-header .portfolio-language button {
     font-family: J;
     font-weight: 400;
 }
