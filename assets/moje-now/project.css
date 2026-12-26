@@ -53,12 +53,14 @@
     }
 }
 
-.moje-programme-grid {
+.moje-programme-grid,
+.moje-book-mobile {
     display: none;
 }
 
 @media (max-width: 680px) {
-    .moje-programme-overview {
+    .moje-programme-overview,
+    .moje-book-overview {
         display: none;
     }
 
@@ -68,7 +70,19 @@
         gap: 12px;
     }
 
-    .moje-programme-grid img {
+    .moje-book-mobile {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .moje-book-single {
+        width: 50%;
+        justify-self: center;
+    }
+
+    .moje-programme-grid img,
+    .moje-book-mobile img {
         display: block;
         width: 100%;
         height: auto;
