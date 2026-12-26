@@ -13,3 +13,17 @@
         transform: none;
     }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+    #works.gallery-row .work-item:focus-visible {
+        z-index: 1;
+        transform: scale(1.09);
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    #works.gallery-row .work-item:hover {
+        z-index: 1;
+        transform: scale(1.09);
+    }
+}
