@@ -1,0 +1,30 @@
+#works.home-objects {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.home-objects .home-object:nth-child(n+7) {
+    display: none;
+}
+
+.home-objects .home-object video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: var(--portfolio-background);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.home-objects video.is-playing {
+    opacity: 1;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    #works.home-objects .home-object:hover,
+    #works.home-objects .home-object:focus-visible {
+        transform: translateY(-4px) scale(1.09);
+        z-index: 1;
+    }
+}
