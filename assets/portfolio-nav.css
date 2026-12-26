@@ -4,7 +4,7 @@ html[lang="ko"] .portfolio-en {
 }
 
 .portfolio-header nav ul {
-    align-items: center;
+    align-items: baseline;
     gap: clamp(12px, 2.5vw, 30px);
 }
 
@@ -22,7 +22,7 @@ html[lang="ko"] .portfolio-en {
 
 .portfolio-language {
     display: flex;
-    align-items: center;
+    align-items: baseline;
 }
 
 html[lang="en"] .portfolio-language button[data-language="en"],
