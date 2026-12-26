@@ -78,3 +78,32 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
         gap: 9px;
     }
 }
+
+@font-face {
+    font-family: "Onul Samhwa";
+    src: url("onul-samhwa.woff") format("woff");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+body, body button, body input, body select, body textarea {
+    font-family: "Onul Samhwa", Arial, sans-serif;
+}
+
+.portfolio-header .portfolio-name,
+.portfolio-header #home-link,
+.portfolio-header #works-link {
+    font-family: J;
+}
+
+#works.home-objects .home-object[href="romis-outfit.html"] img {
+    width: 50%;
+    margin-inline: auto;
+}
+
+#project-container.project-layout .outfit-media .outfit-package img {
+    width: 50%;
+    height: clamp(95px, 16.5vw, 230px);
+    margin-inline: auto;
+}
