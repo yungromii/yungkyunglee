@@ -1,3 +1,12 @@
+@font-face {
+    font-family: "Uncut Sans";
+    src: url("fonts/uncut-sans/UncutSans-Regular.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    size-adjust: 108%;
+}
+
 /* Match the project text and media to the site header's left edge. */
 .project-page {
     --project-gutter: 20px;
@@ -34,6 +43,10 @@
     font: inherit;
     text-align: left;
     margin: 0;
+}
+
+.project-layout:not(.portfolio-about) .project-heading > h1 {
+    font-weight: 400;
 }
 
 .project-intro {
