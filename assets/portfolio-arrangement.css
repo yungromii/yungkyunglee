@@ -126,6 +126,12 @@
     margin-top: var(--media-gap);
 }
 
+.project-layout .nodeul-applications > .poster {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - var(--media-gap)) / 2);
+}
+
 .project-layout .nodeul-applications .ti-group {
     display: grid;
     width: 100%;
@@ -218,6 +224,10 @@
     .project-page #project-container > .romi-world-editions,
     .project-page #project-container > .outfit-media {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-layout .nodeul-applications > .poster {
+        width: 100%;
     }
 
     .project-layout .nodeul-tickets {
@@ -433,14 +443,15 @@
 }
 
 .media-tabs button {
-    min-width: 76px;
-    min-height: 44px;
-    padding: 8px 16px;
+    min-width: 61px;
+    min-height: 35px;
+    padding: 6px 13px;
     border: 0;
     border-radius: 0;
     background: #fff;
     color: #000;
     font: inherit;
+    font-size: 0.8em;
     cursor: pointer;
 }
 
