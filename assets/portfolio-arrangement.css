@@ -145,9 +145,40 @@
     zoom: 1;
 }
 
-.project-layout .nodeul-band {
-    align-items: center;
+.project-layout .nodeul-applications .ti-group {
+    display: grid;
+    width: 100%;
     gap: var(--media-gap);
+}
+
+.project-layout .nodeul-tickets {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.project-layout .nodeul-applications .nodeul-banners {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 420px;
+}
+
+.project-layout .nodeul-applications .nds {
+    width: 100%;
+    min-width: 0;
+    zoom: 1;
+}
+
+.project-layout .nodeul-band {
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    gap: var(--media-gap);
+}
+
+.project-layout .nodeul-band > .imagee-item,
+.project-layout .nodeul-band img {
+    width: auto;
+}
+
+.project-layout .nodeul-band img {
+    height: clamp(180px, 23vw, 340px);
 }
 
 @media (max-width: 680px) {
@@ -168,6 +199,10 @@
     .project-page #project-container > .romi-world-editions,
     .project-page #project-container > .outfit-media {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-layout .nodeul-tickets {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     .project-layout .moje-feature {

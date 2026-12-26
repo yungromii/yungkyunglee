@@ -57,6 +57,12 @@
     object-position: left center;
 }
 
+@media (min-width: 960px) {
+    .works-gallery .gallery-work {
+        grid-column: span 4;
+    }
+}
+
 .works-gallery #category-filters {
     display: flex;
     flex-wrap: wrap;
