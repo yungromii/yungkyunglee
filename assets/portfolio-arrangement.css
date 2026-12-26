@@ -391,7 +391,7 @@
     width: 70%;
 }
 .project-layout .night-print > a:first-child {
-    width: 32%;
+    width: 52%;
 }
 .night-pair a, .night-pair img {
     display: block;
@@ -405,7 +405,7 @@
 @media (max-width: 700px) {
     .project-layout .night-pair { grid-template-columns: minmax(0, 1fr); }
     .project-layout .night-print > a { width: 100%; }
-    .project-layout .night-print > a:first-child { width: 64%; }
+    .project-layout .night-print > a:first-child { width: 84%; }
 }
 
 .media-tab-page #project-container.project-layout {
