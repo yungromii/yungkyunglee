@@ -90,6 +90,15 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 }
 
 @font-face {
+    font-family: "Uncut Sans";
+    src: url("fonts/uncut-sans/UncutSans-Regular.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    size-adjust: 108%;
+}
+
+@font-face {
     font-family: "Onul Samhwa";
     src: url("onul-samhwa.woff") format("woff");
     font-style: normal;
@@ -107,15 +116,13 @@ body, body button, body input, body select, body textarea {
 }
 
 .portfolio-header {
-    font-family: "Onul Samhwa", "Uncut Sans", Arial, sans-serif;
+    font-family: "Uncut Sans", "Gothic A1", "Onul Samhwa", Arial, sans-serif;
+    font-weight: 400;
 }
 
-.portfolio-header .portfolio-name,
-.portfolio-header #home-link,
-.portfolio-header #works-link,
 .portfolio-header .portfolio-language button {
-    font-family: J;
-    font-weight: 400;
+    font-family: inherit;
+    font-weight: inherit;
 }
 
 #works.home-objects .home-object[href="romis-outfit.html"] img {
