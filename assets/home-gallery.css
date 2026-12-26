@@ -40,3 +40,10 @@
 .home-object--card {
     --paper-width: 53px;
 }
+
+#works.home-objects .home-object.home-object--badge img {
+    width: 100%;
+    aspect-ratio: 1162 / 1500;
+    object-fit: contain;
+    object-position: center;
+}
