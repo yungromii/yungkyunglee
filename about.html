@@ -8,13 +8,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@300&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/portfolio-nav.css?v=gothic-a1">
+    <link rel="stylesheet" href="assets/portfolio-nav.css?v=about-close">
     <script src="assets/portfolio-language.js"></script>
     <link rel="stylesheet" href="assets/project-layout.css?v=header-flow">
 </head>
 <body class="project-page">
     <header class="portfolio-header">
-        <a class="portfolio-name" href="about.html" aria-current="page"><span class="portfolio-en" lang="en">YUNGKYUNG LEE</span><span class="portfolio-ko" lang="ko">이영경</span></a>
+        <a class="portfolio-name" id="about-close" href="index.html" aria-label="Close About / 소개 닫기">X</a>
         <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html" id="home-link">GALLERY</a></li>
@@ -41,5 +41,18 @@
             </dl>
         </div>
     </main>
+    <script>
+        const aboutClose = document.getElementById("about-close");
+        aboutClose.addEventListener("click", event => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            if (!document.referrer || history.length < 2) return;
+
+            const previousPage = new URL(document.referrer);
+            if (previousPage.origin !== location.origin || previousPage.pathname === location.pathname) return;
+
+            event.preventDefault();
+            history.back();
+        });
+    </script>
 </body>
 </html>

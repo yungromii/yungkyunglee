@@ -54,12 +54,13 @@ html[lang="ko"] .portfolio-language button[data-language="ko"],
 .portfolio-about .about-contact {
     display: grid;
     grid-template-columns: max-content minmax(0, 1fr);
-    gap: 4px 12px;
+    gap: 4px 36px;
     margin: 0;
 }
 
 .portfolio-about .about-contact dd {
     min-width: 0;
+    overflow-wrap: anywhere;
     margin: 0;
 }
 
