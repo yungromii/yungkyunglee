@@ -364,15 +364,15 @@
     .project-layout .night-print > a:first-child { width: 64%; }
 }
 
-.outfit-page #project-container.project-layout {
+.media-tab-page #project-container.project-layout {
     padding-bottom: calc(76px + env(safe-area-inset-bottom));
 }
 
-.outfit-page #project-container > .media-section[hidden] {
+.media-tab-page #project-container > [role="tabpanel"][hidden] {
     display: none;
 }
 
-.outfit-footer {
+.media-tab-footer {
     position: fixed;
     inset-inline: 0;
     bottom: max(20px, env(safe-area-inset-bottom));
@@ -382,13 +382,13 @@
     pointer-events: none;
 }
 
-.outfit-tabs {
+.media-tabs {
     display: flex;
     gap: 8px;
     pointer-events: auto;
 }
 
-.outfit-tabs button {
+.media-tabs button {
     min-width: 76px;
     min-height: 44px;
     padding: 8px 16px;
@@ -400,12 +400,12 @@
     cursor: pointer;
 }
 
-.outfit-tabs button[aria-selected="true"] {
+.media-tabs button[aria-selected="true"] {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
 
-.outfit-tabs button:focus-visible {
+.media-tabs button:focus-visible {
     outline: 2px solid #fff;
     outline-offset: 3px;
 }

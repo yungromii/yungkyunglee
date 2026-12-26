@@ -14,9 +14,9 @@
     <link rel="stylesheet" href="assets/portfolio-nav.css?v=header-language">
     <script src="assets/portfolio-language.js"></script>
     <link rel="stylesheet" href="assets/project-layout.css?v=header-flow">
-    <link rel="stylesheet" href="assets/portfolio-arrangement.css">
+    <link rel="stylesheet" href="assets/portfolio-arrangement.css?v=project-media-tabs">
 </head>
-<body class="project-page">
+<body class="project-page media-tab-page">
     <header class="portfolio-header">
         <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
         <nav aria-label="Main navigation">
@@ -45,17 +45,25 @@
        
     
 
-        <div class="media-section media-section--stacked street-angels-media">
-            <div class="video-container">
-                <video autoplay muted loop playsinline>
-                    <source src="assets/vid/StreetAngels.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-            </div>
+        <div class="video-container" id="street-animation" role="tabpanel" aria-labelledby="street-animation-tab">
+            <video autoplay muted loop playsinline>
+                <source src="assets/vid/StreetAngels.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="media-section media-section--stacked street-angels-media" id="street-goods" role="tabpanel" aria-labelledby="street-goods-tab" hidden>
             <div class="imagee-item sticker"><img src="assets/img/PinkSticker.webp" alt="STREET ANGELS 스티커" loading="lazy"></div>
         </div>
     </section>
 
+    <footer class="media-tab-footer">
+        <div class="media-tabs" role="tablist" aria-label="STREET ANGELS">
+            <button type="button" id="street-animation-tab" role="tab" aria-selected="true" aria-controls="street-animation">ANIMATION</button>
+            <button type="button" id="street-goods-tab" role="tab" aria-selected="false" aria-controls="street-goods" tabindex="-1">GOODS</button>
+        </div>
+    </footer>
+
     <script type="text/javascript" src="assets/init.js"></script>
+    <script src="assets/project-media-tabs.js"></script>
 </body>
 </html>

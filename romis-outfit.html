@@ -11,9 +11,9 @@
     <link rel="stylesheet" href="assets/portfolio-nav.css?v=header-language">
     <script src="assets/portfolio-language.js"></script>
     <link rel="stylesheet" href="assets/project-layout.css?v=header-flow">
-    <link rel="stylesheet" href="assets/portfolio-arrangement.css?v=outfit-tabs">
+    <link rel="stylesheet" href="assets/portfolio-arrangement.css?v=project-media-tabs">
 </head>
-<body class="project-page outfit-page">
+<body class="project-page media-tab-page">
     <header class="portfolio-header">
         <a class="portfolio-name" href="about.html"><span class="portfolio-en" lang="en">Yungkyung Lee</span><span class="portfolio-ko" lang="ko">이영경</span></a>
         <nav aria-label="Main navigation">
@@ -55,48 +55,14 @@
         </div>
     </section>
 
-    <footer class="outfit-footer">
-        <div class="outfit-tabs" role="tablist" aria-label="ROMI’s OUTFIT">
+    <footer class="media-tab-footer">
+        <div class="media-tabs" role="tablist" aria-label="ROMI’s OUTFIT">
             <button type="button" id="outfit-web-tab" role="tab" aria-selected="true" aria-controls="outfit-web">WEB</button>
             <button type="button" id="outfit-goods-tab" role="tab" aria-selected="false" aria-controls="outfit-goods" tabindex="-1">GOODS</button>
         </div>
     </footer>
 
     <script type="text/javascript" src="assets/init.js"></script>
-    <script>
-        const outfitTabs = [...document.querySelectorAll(".outfit-tabs [role='tab']")];
-        const outfitVideo = document.querySelector("#outfit-web video");
-
-        function selectOutfitTab(selectedTab) {
-            outfitTabs.forEach(tab => {
-                const selected = tab === selectedTab;
-                tab.setAttribute("aria-selected", String(selected));
-                tab.tabIndex = selected ? 0 : -1;
-                document.getElementById(tab.getAttribute("aria-controls")).hidden = !selected;
-            });
-
-            if (selectedTab.id === "outfit-web-tab") {
-                outfitVideo.play().catch(() => {});
-            } else {
-                outfitVideo.pause();
-            }
-            window.scrollTo(0, 0);
-        }
-
-        outfitTabs.forEach((tab, index) => {
-            tab.addEventListener("click", () => selectOutfitTab(tab));
-            tab.addEventListener("keydown", event => {
-                let nextTab;
-                if (event.key === "ArrowLeft" || event.key === "ArrowRight") nextTab = outfitTabs[1 - index];
-                if (event.key === "Home") nextTab = outfitTabs[0];
-                if (event.key === "End") nextTab = outfitTabs[outfitTabs.length - 1];
-                if (!nextTab) return;
-
-                event.preventDefault();
-                selectOutfitTab(nextTab);
-                nextTab.focus();
-            });
-        });
-    </script>
+    <script src="assets/project-media-tabs.js"></script>
 </body>
 </html>
