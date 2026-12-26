@@ -65,5 +65,40 @@
             <img src="assets/home/terayama-poster.webp" width="660" height="934" alt="테라야마 슈지 전시 포스터" loading="lazy" decoding="async">
         </a>
     </main>
+    <script>
+(() => {
+    const gallery = document.querySelector("#works.home-objects");
+    const groups = new Map();
+    for (const card of gallery.children) {
+        const project = card.getAttribute("href");
+        if (!groups.has(project)) groups.set(project, []);
+        groups.get(project).push(card);
+    }
+
+    function shuffle(items) {
+        for (let i = items.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [items[i], items[j]] = [items[j], items[i]];
+        }
+        return items;
+    }
+
+    // Pack pairs first so no project crosses a row boundary.
+    const columns = getComputedStyle(gallery).gridTemplateColumns.split(" ").length;
+    const rows = [];
+    const projects = shuffle([...groups.values()]).sort((a, b) => b.length - a.length);
+    for (const group of projects) {
+        let row = rows.find(r => r.flat().length + group.length <= columns);
+        if (!row) {
+            row = [];
+            rows.push(row);
+        }
+        row.push(group);
+    }
+    for (const row of shuffle(rows)) {
+        for (const group of shuffle(row)) gallery.append(...group);
+    }
+})();
+    </script>
 </body>
 </html>

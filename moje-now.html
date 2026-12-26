@@ -14,6 +14,17 @@
     <script src="assets/portfolio-language.js"></script>
     <link rel="stylesheet" href="assets/project-layout.css?v=header-flow">
     <link rel="stylesheet" href="assets/portfolio-arrangement.css">
+    <style>
+        .project-layout .moje-feature {
+            display: block;
+            width: calc((100% - var(--media-gap)) * 1.6 / 3.45);
+            margin-inline: auto;
+        }
+        .moje-feature > a, .moje-feature img { display: block; width: 100%; height: auto; }
+        @media (max-width: 680px) {
+            .project-layout .moje-feature { width: 80%; }
+        }
+    </style>
 </head>
 <body class="project-page moje-page">
     <header class="portfolio-header">
